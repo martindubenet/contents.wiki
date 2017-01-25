@@ -1,4 +1,4 @@
-Strings of lorem ipsum text with character (bytes) count
+Strings of lorem ipsum text with character (bytes) count. This should be useful for *graphic designer* and *content editors*.
 
 ## Plain text
 *Note:* The following strings are displayed within `<li>` tags so make sure to clean your selection before pasting it in your WYSIWYG.
