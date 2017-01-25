@@ -1,4 +1,6 @@
-    <p>This <strong>temporary text is part of the <em>WYSIWYG editor</em></strong> and was <kbd title="&laquo;kbd&raquo;">copy/pasted</kbd> here to get text for testing the content layout of this site.</p>
+This **temporary text is part of the _WYSIWYG editor_** and was `copy/pasted` here to get text for testing the content layout of this site.
+
+    <p>This <strong>temporary text is part of the <em>WYSIWYG editor</em></strong> and was <code title="&laquo;code&raquo;">copy/pasted</code> here to get text for testing the content layout of this site.</p>
     <p>060 bytes lôrem ïpsum <a href="#internal_link_example" title="#internal_link_example">internal link</a> VS <a href="http://example.com/" title="http://example.com/" target="_blank">external link</a> à dolor</p>
 
     <h1>Heading level 1</h1>
