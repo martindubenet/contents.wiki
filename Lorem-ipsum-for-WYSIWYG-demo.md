@@ -34,3 +34,4 @@ This **temporary text is part of the _WYSIWYG editor_** and was `copy/pasted` he
         <li>Third and last item of <code>&laquo;li&raquo;</code> list.</li>
     </ul>
     <p>120 bytes lôrem ïpsum dolor sit àmety consectetur adipiscing elit. Étiam suscipit velit velà venenatis accumsan volutpat</p>
+    <p>036 bytes lôrem ïpsum des caractères</p>
