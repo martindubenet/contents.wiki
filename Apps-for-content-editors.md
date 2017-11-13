@@ -15,5 +15,5 @@
 
 ## Screencast
 
-* [Open Broadcaster Software (OBS)](https://obsproject.com/) : Free open source (_OS: Windows, Mac OS and Linux_)
+* [Open Broadcaster Software (OBS)](https://obsproject.com/download) : Free open source (_OS: Windows, Mac OS and Linux_)
 * [CamStudio](http://camstudio.org/) : Free open source (_OS: Windows only_)
