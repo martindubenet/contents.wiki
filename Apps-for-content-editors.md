@@ -1,7 +1,7 @@
 ## HTML editing
 
-* [Microsoft Visual Studio Code](https://github.com/smartdub/wed-dev/wiki/app:-Visual-Studio-Code) : Lite source code editor (_available Windows, Mac OS and Linux_).
-* [Sublime Text](https://www.sublimetext.com/) : Open source code editor (_OS: Windows, Mac OS and Linux_).
+* [Microsoft Visual Studio Code](https://github.com/smartdub/wed-dev/wiki/app:-Visual-Studio-Code) : Lite source code editor.
+* [Sublime Text](https://www.sublimetext.com/) : Open source code editor.
 
 ## Image editing
 
@@ -15,5 +15,5 @@
 
 ## Screencast
 
-* [Open Broadcaster Software (OBS)](https://obsproject.com/download) : Free open source (_OS: Windows, Mac OS and Linux_)
+* [Open Broadcaster Software (OBS)](https://obsproject.com/download) : Free open source.
 * [CamStudio](http://camstudio.org/) : Free open source (_OS: Windows only_)
