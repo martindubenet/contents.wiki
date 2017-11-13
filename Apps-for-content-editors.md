@@ -1,4 +1,4 @@
-HTML editing
+## HTML editing
 
 * [Microsoft Visual Studio Code](https://github.com/smartdub/wed-dev/wiki/app:-Visual-Studio-Code) : Lite source code editor (_available Windows, Mac OS and Linux_).
 * [Sublime Text](https://www.sublimetext.com/) : Open source code editor (_OS: Windows, Mac OS and Linux_).
