@@ -1,5 +1,3 @@
-***
-
 ##### My wikis:
   [ Content editors
  ][ [Front-end web developement](/smartdub/wed-dev/wiki)
