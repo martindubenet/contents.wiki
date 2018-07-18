@@ -2,6 +2,7 @@ Dear web site developers,
 
 This **temporary text is part of the _WYSIWYG editor_** and was `copy/pasted` here to get text for testing the content layout of your site before _content editors_ have access to your CMS.
 
+    <!-- ==== WYSIWYG placeholder begins ========================= -->
     <p>This <strong>temporary text is part of the <em>WYSIWYG editor</em></strong> and was <kbd title="Keyboard tag &laquo;kbd&raquo;">copy/pasted</kbd> here to get text for testing the content layout of this site before <q title="Quote tag &laquo;q&raquo;">content editors</q> have access to your CMS.</p>
     <p>060 bytes lôrem ïpsum <code>&laquo;a href&raquo;</code> <a href="#internal_link_example" title="#internal_link_example">internal link</a> VS <a href="http://example.com/" title="http://example.com/" target="_blank">external link</a> à dolor</p>
 
@@ -38,3 +39,4 @@ This **temporary text is part of the _WYSIWYG editor_** and was `copy/pasted` he
     <p>066 bytes lôrem ïpsum dolor sit àmety consectetur adipis sixty-six</p>
     <iframe width="560" height="315" src="https://www.youtube.com/embed/M7lc1UVf-VE" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
     <p>500 bytes lôrem ïpsum dolor sit àmet, consectetur adipiscing elit. Sed ut ornare enim, ac tempor velit. Pellentesque id Ôdio scelerisque, feugiat lectus non, tristique leo. Aenean tincidunt vel risus at imperdiet. Donec rutrum malesuada urna at lacinia. Praesent pharetra porttitor elit vitae varius. çras commodo magna quis erat ultrices, et ultrices erat cursus. Maecenas eget orci lôrem. Suspendisse at arcu ac nisl blandit pretium quis et elit. Quisque ultrices dolor rhoncus, feugiat nulla àmet.</p>
+    <!-- ==== WYSIWYG placeholder ends ========================= -->
