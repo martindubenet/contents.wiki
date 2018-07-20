@@ -27,11 +27,11 @@ This **temporary text is part of the _WYSIWYG editor_** and was `copy/pasted` he
     </ul>
     <p>066 bytes lôrem ïpsum dolor sit àmety consectetur adipis sixty-six</p>
     <h4>Ordered list items <code>&laquo;ol&raquo;</code></h4>
-    <ul>
+    <ol>
         <li>First item of <code>&laquo;li&raquo;</code> list;</li>
         <li>2nd item of <code>&laquo;li&raquo;</code> list with long lôrem ïpsum dolor sit àmet, consectetur adipiscing elit. Donec vel sagittis mi. Pellentesque mollis mauris in Ôdio congue dictum. Aenean ultricies ligula at dui condimentum aliquet;</li>
         <li>Third and last item of <code>&laquo;li&raquo;</code> list.</li>
-    </ul>
+    </ol>
     <p>120 bytes lôrem ïpsum dolor sit àmety consectetur adipiscing elit. Étiam suscipit velit velà venenatis accumsan volutpat</p>
     <p>036 bytes lôrem ïpsum des caractères</p>
 
