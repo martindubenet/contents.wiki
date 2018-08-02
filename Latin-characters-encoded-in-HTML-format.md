@@ -28,8 +28,9 @@
 * `&amp;` 	= &	[Esperluette](https://fr.wikipedia.org/wiki/Esperluette)
 * `&#64;`       = @     _Arobase_
 * `&#8416;`     = ⃠      _Désactivé_
-* `&#10687;`    = ⦿    _Choisie, Sélectionné_ (radio)
-* `&#10004;`    = ✔    _Crochet, sélectionné_ (checkbox checked)
+* `&#10687;`    = ⦿    _Choisie_ ou _Sélectionné_ (radio)
+* `&#10004;`    = ✔    _Crochet_ ou _Sélectionné_ (checkbox checked)
+* `&#10060;`    = ❌   _Fermé_ ou _Désélectionné_
 * `&deg;`       = °     _Degré_
 * `&quot;` 	= " 	_Double guillemets anglais_	
 * `&laquo;` 	= « 	_Guillemets français de d'ouverture_
