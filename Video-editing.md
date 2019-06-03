@@ -1,6 +1,6 @@
 ## Converting a video to `.mp4` file format
 
-1. Install and launch VLC Media Player
+1. Install and launch [**VLC Media Player**](https://www.videolan.org/)
 2. From the VLC menu, go to _**Media** ➥ **Convert/Save…**_
 3. In the _File_ tab, click the _+Add…_ button and select your file to convert.
 4. Click on the _**Convert/Save…**_ button at the bottom.
