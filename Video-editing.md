@@ -1,4 +1,16 @@
-## how to revert a video to play backward
+## Converting a video to `.mp4` file format
+
+1. Install and launch VLC Media Player
+2. From the VLC menu, go to _**Media** ➥ **Convert/Save…**_
+3. In the _File_ tab, click the _+Add…_ button and select your file to convert.
+4. Click on the _**Convert/Save…**_ button at the bottom.
+5. From the _Convert_ window, in the _Sectings_ section, choose the profile `Video - H.264 + MP3 (MP4)`.
+6. In the _Destination_ folder, browse to confirm the folder destination.
+7. Click _**Start**_ button.
+8. Your done.
+
+
+## Reverting a video to make it play backward
 
 1. http://ffmpeg.org/download.html
 2. Choose the [_**Windows Builds**_](https://ffmpeg.zeranoe.com/builds/) option. This should take you to an other website.
