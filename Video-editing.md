@@ -22,7 +22,7 @@
 8. Copy/Paste the following line within your Git Bash Terminal window:
 
 ```
-./ffmpeg.exe -i _Original.mp4 -vf reverse -af areverse -c:v libx264 -preset fast -crf 11 _Reversed.mp4
+./ffmpeg.exe -i _Original.mp4 -vf reverse -af areverse -c:v libx264 -preset fast -crf 22 _Reversed.mp4
 ```
 
 9. The execution will go on printing about 100 lines after what you should see the new files `_Reversed.mp4` within File Explorer.
