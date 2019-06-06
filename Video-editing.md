@@ -10,7 +10,7 @@
 8. Your done.
 
 
-## Reverting a video to make it play backward
+## Reverting a video to make it play backward (on Windows OS)
 
 1. http://ffmpeg.org/download.html
 2. Choose the [_**Windows Builds**_](https://ffmpeg.zeranoe.com/builds/) option. This should take you to an other website.
