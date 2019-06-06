@@ -2,7 +2,7 @@ Strings of lorem ipsum text with character (bytes) count. This should be useful 
 
 > Note1: _The following strings are displayed within `<li>` tags so make sure to clean your selection before pasting it in your WYSIWYG._
 
-> Note2: _The same strings displayed as PHP variable strings is [available here](martindubenet/wed-dev/wiki/Lorem-ipsum-strings)._
+> Note2: _The same strings displayed as PHP variables are [available here](martindubenet/wed-dev/wiki/Lorem-ipsum-strings)._
 
 ## Plain text
 
