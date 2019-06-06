@@ -1,9 +1,11 @@
 Strings of lorem ipsum text with character (bytes) count. This should be useful for *graphic designer* and *content editors*.
 
-![Lorem ipsum icon](https://i.imgur.com/mVDxgP7.png)
+> *Note:* The following strings are displayed within `<li>` tags so make sure to clean your selection before pasting it in your WYSIWYG.
 
 ## Plain text
-*Note:* The following strings are displayed within `<li>` tags so make sure to clean your selection before pasting it in your WYSIWYG.
+
+![Lorem ipsum icon](https://i.imgur.com/mVDxgP7.png)
+
 - 010 bytes
 - 015 bytes lôrem
 - 020 bytes lôrem ïpsu
