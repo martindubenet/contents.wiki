@@ -5,7 +5,7 @@
 
 # Bug fix
 
-### Resolve issue with _Adobe XD not launching on Windows 10_
+### Resolve issue with « [_Adobe XD not launching on Windows 10_](https://forums.adobe.com/thread/2283870) »
 
 1. Uninstall XD.
 2. Quit Creative Cloud Desktop app and kill all related processes from Task manager.
