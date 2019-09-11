@@ -1,7 +1,8 @@
 # Useful links
 
-1. Youtube [Adobe Creative Cloud : Adobe XD](https://www.youtube.com/user/AdobeCreativeCloud/search?query=adobe+xd)
-2. [XdrResources.co](https://xdresources.co/)
+1. Adobe Cloud Server Status : https://status.adobe.com/
+2. Youtube [Adobe Creative Cloud : Adobe XD](https://www.youtube.com/user/AdobeCreativeCloud/search?query=adobe+xd)
+3. [XdrResources.co](https://xdresources.co/)
 
 # Bug fix
 
