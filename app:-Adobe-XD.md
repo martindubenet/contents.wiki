@@ -4,6 +4,14 @@
 2. Youtube [Adobe Creative Cloud : Adobe XD](https://www.youtube.com/user/AdobeCreativeCloud/search?query=adobe+xd)
 3. [XdrResources.co](https://xdresources.co/)
 
+Editing SVG image within Adobe XD
+
+![Editing SVG image within Adobe XD](https://i.imgur.com/vRfkj3b.png)
+
+1. Select the parent layer.
+2. Enable « LOCK ASPECT » option.
+3. Desable the « RESPONSIVE RESIZE » option.
+
 # Bug fix
 
 ### Resolve issue with « [_Adobe XD not launching on Windows 10_](https://forums.adobe.com/thread/2283870) »
