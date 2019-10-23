@@ -23,3 +23,5 @@ Editing SVG image within Adobe XD
 5. Delete the folder « **Adobe XD** » from  `C:\Program Files\Common Files\Adobe`
 6. Restart computer.
 7. Install XD.
+
+https://helpx.adobe.com/creative-cloud/kb/cc-cleaner-tool-installation-problems.html
