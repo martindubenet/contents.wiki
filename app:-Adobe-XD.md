@@ -4,7 +4,7 @@
 2. Youtube [Adobe Creative Cloud : Adobe XD](https://www.youtube.com/user/AdobeCreativeCloud/search?query=adobe+xd)
 3. [XdrResources.co](https://xdresources.co/)
 
-Editing SVG image within Adobe XD
+Resizing or Editing SVG image within Adobe XD
 
 ![Editing SVG image within Adobe XD](https://i.imgur.com/vRfkj3b.png)
 
