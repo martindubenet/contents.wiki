@@ -4,6 +4,11 @@
 2. Youtube [Adobe Creative Cloud : Adobe XD](https://www.youtube.com/user/AdobeCreativeCloud/search?query=adobe+xd)
 3. [XdrResources.co](https://xdresources.co/)
 
+## My plugins
+
+1. [Grids Plus](https://sugarsweetapps.com/grids-plus/)
+2. [VizzyCharts](https://www.vizzycharts.com/)
+
 Resizing or Editing SVG image within Adobe XD
 
 ![Editing SVG image within Adobe XD](https://i.imgur.com/vRfkj3b.png)
