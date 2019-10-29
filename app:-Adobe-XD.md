@@ -4,12 +4,18 @@
 2. Youtube [Adobe Creative Cloud : Adobe XD](https://www.youtube.com/user/AdobeCreativeCloud/search?query=adobe+xd)
 3. [XdrResources.co](https://xdresources.co/)
 
-## My plugins
+### Plugins
+
+> For XD to know your plugin exists, you'll need to put it in a certain folder on your computer and give it a name. On this page, you can learn where plugins are stored on your machine.
+> * Windows : `C:\Users\%USERNAME%\AppData\Local\Packages\Adobe.CC.XD_adky2gkssdxte\LocalState\`
+> * Mac OS : `~/Library/Application\ Support/Adobe/Adobe\ XD/`
 
 1. [Grids Plus](https://sugarsweetapps.com/grids-plus/)
 2. [VizzyCharts](https://www.vizzycharts.com/)
 
-Resizing or Editing SVG image within Adobe XD
+# Tips and tricks
+
+### Resizing or Editing SVG image within Adobe XD
 
 ![Editing SVG image within Adobe XD](https://i.imgur.com/vRfkj3b.png)
 
