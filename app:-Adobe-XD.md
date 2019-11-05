@@ -11,6 +11,7 @@
 > * Mac OS : `~/Library/Application\ Support/Adobe/Adobe\ XD/`
 
 1. [Grids Plus](https://sugarsweetapps.com/grids-plus/)
+2. [Maps generator](https://github.com/boopeshmahendran/AdobeXD-maps/)
 2. [VizzyCharts](https://www.vizzycharts.com/)
 
 # Tips and tricks
