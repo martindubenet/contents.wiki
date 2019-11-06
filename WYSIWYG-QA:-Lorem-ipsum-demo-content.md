@@ -40,6 +40,6 @@ This **temporary text is part of the _WYSIWYG editor_** and was `copy/pasted` he
 
         <h3>Youtube embed</h3>
         <p>066 bytes lôrem ïpsum dolor sit àmety consectetur adipis sixty-six</p>
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/M7lc1UVf-VE" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+        <iframe width="300" src="https://www.youtube.com/embed/M7lc1UVf-VE" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
         <p>500 bytes lôrem ïpsum dolor sit àmet, consectetur adipiscing elit. Sed ut ornare enim, ac tempor velit. Pellentesque id Ôdio scelerisque, feugiat lectus non, tristique leo. Aenean tincidunt vel risus at imperdiet. Donec rutrum malesuada urna at lacinia. Praesent pharetra porttitor elit vitae varius. çras commodo magna quis erat ultrices, et ultrices erat cursus. Maecenas eget orci lôrem. Suspendisse at arcu ac nisl blandit pretium quis et elit. Quisque ultrices dolor rhoncus, feugiat nulla àmet.</p>
     <!-- ==== WYSIWYG placeholder ends ========================= -->
