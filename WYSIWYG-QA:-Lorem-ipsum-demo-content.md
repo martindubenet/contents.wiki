@@ -2,6 +2,9 @@ Dear web site developers,
 
 This **temporary text is part of the _WYSIWYG editor_** and was `copy/pasted` here to get text for testing the content layout of your site before _content editors_ have access to your CMS.
 
+| Just `Copy/Paste` the following block of code within the *HTML view* of your WYSIWYG frame. |
+| --- |
+
     <!-- ==== WYSIWYG placeholder begins ========================= -->
     <p>This <strong>temporary text is part of the <em>WYSIWYG editor</em></strong> and was <kbd title="Keyboard tag &laquo;kbd&raquo;">copy/pasted</kbd> here to get text for testing the content layout of this site before <q title="Quote tag &laquo;q&raquo;">content editors</q> have access to your CMS.</p>
     <p>060 bytes lôrem ïpsum <code>&laquo;a href&raquo;</code> <a href="#internal_link_example" title="#internal_link_example">internal link</a> VS <a href="http://example.com/" title="http://example.com/" target="_blank">external link</a> à dolor</p>
