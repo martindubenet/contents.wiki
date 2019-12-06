@@ -1,4 +1,4 @@
-### Welcome to the demo-contents wiki!
+Welcome to the demo-contents wiki!
 
 ***
 
