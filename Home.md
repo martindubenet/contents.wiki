@@ -19,6 +19,10 @@ Welcome to the demo-contents wiki!
 * [Gimp](https://www.gimp.org/downloads/) : Open source photo editor _à la Photoshop_.
 * [InkScape](http://www.inkscape.org/) : Vertorial drawing app. Great vector graphic design for clean SVG files.
 
+### Images conversion (photos and videos)
+
+* [Irfan View](https://www.irfanview.com/) : Allow batch converting of Google's `.webp` picture files.
+
 ## Translating
 
 * [PoEdit](https://poedit.net/) : Translation editor for `.po` files.
