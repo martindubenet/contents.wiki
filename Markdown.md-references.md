@@ -10,5 +10,5 @@ For instance Github use it's own variation of _Markdown-here_, which itself is a
 # Markdown tools
 
 * [Markdown PDF](https://github.com/alanshaw/markdown-pdf) : Node module that converts Markdown files to PDFs.
-* [Typora.io](https://www.typora.io/) : An open sourced Markdown editor standalone software supported on Linux, Mac & Windows.
+* [Typora.io](https://www.typora.io/) : An open sourced Markdown editor standalone software supported on Linux, Mac & Windows. Read more : [_Typora.io Tips and Tricks_](/martindubenet/wed-dev/wiki/app-•-Typora.io-for-Markdown).
 * [Mardown-Here Live Demo](https://markdown-here.com/livedemo.html)
