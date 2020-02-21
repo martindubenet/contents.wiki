@@ -4,8 +4,12 @@
 
 All vector icons are designed in an artboard size of **612 X 612 pixels**
 
-## Design Light Icon
+### Adobe Illustrator Strokes
 
-> _CSS_ `font-weight: 300;`
+| Font-weight | Stroke Weight | Cap | Corner | Align Stroke | CSS weight value |
+| --- | :---: | --- | --- | --- | :---: |
+| `fal` **Light** | 28px | Rounded | Miter join | Align stroke to the inside | `300` |
+| `far` **Regular** | 32px | Rounded | Miter join | Align stroke to the inside | `400` |
+| `fas` **Solid** | - | Rounded | Miter join | Align stroke to the inside | `900` |
 
-The main stroke (path) is **28px** wide (_relative to a 612x612 artboard_)
+> _The stroke weight values are relative to a 612x612 artboard._
