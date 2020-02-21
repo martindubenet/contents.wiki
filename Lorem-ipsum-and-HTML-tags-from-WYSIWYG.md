@@ -7,7 +7,7 @@ This **temporary text is part of the _WYSIWYG editor_** and was `copy/pasted` he
 
     <!-- ==== WYSIWYG placeholder begins ========================= -->
         <p>This <strong title="Strong (or bold) tag &lt;strong&gt;">temporary text is part of the <em title="Emphasis (or italic) tag &lt;em&gt;">WYSIWYG editor</em></strong> and was <kbd title="Keyboard tag &lt;kbd&gt;">copy/pasted</kbd> here to get text for testing the content layout of this site before <q title="Quote tag &lt;q&gt;">content editors</q> have access to your CMS.</p>
-        <p>060 bytes lôrem ïpsum <code>&laquo;a href&raquo;</code> <a href="#internal_link_example" title="#internal_link_example">internal link</a> VS <a href="http://example.com/" title="http://example.com/" target="_blank">external link</a> à dolor this is a <q>quoted <code>&lt;q&gt;</code> string</q> and now paragraph ending.</p>
+        <p>060 bytes lôrem ïpsum <code>&lt;a href&gt;</code> <a href="#internal_link_example" title="#internal_link_example">internal link</a> VS <a href="http://example.com/" title="http://example.com/" target="_blank">external link</a> à dolor this is a <q>quoted <code>&lt;q&gt;</code> string</q> and now paragraph ending.</p>
 
         <h2>Heading level 2 example <code>&laquo;h2&raquo;</code></h2>
         <p>120 bytes lôrem ïpsum dolor sit àmety consectetur adipiscing elit. Étiam suscipit velit velà venenatis accumsan volutpat</p>
