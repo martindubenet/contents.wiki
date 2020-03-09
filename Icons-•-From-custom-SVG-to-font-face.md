@@ -17,6 +17,6 @@
 9. In that project, create a **new custom icon set**.
 10. From the contextual menu of that new set, **import your custom SVG icons**.
 
-> _Make sure to edit_ **⚙Preferences** _metas BEFORE downloading your generated SVG or Font._
+> _Make sure to edit_ **⚙Preferences** _BEFORE downloading your generated **SVG or Font**._
 
 11. From the icomoon app's footer menu, choose either **Generate SVG** _-OR-_ **Generate Font**.
