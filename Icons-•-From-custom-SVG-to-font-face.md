@@ -18,4 +18,4 @@
 10. From the contextual menu of that new set, **import your custom SVG icons**.
 11. From the icomoon app's footer menu, choose either **Generate SVG** _-OR-_ **Generate Font**.
 
-> _Make sure to click on the _cog_ icon to edit metas BEFORE downloading your generated SVG or Font.
+> _Make sure to click on the _cog_ icon to edit metas BEFORE downloading your generated SVG or Font._
