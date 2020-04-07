@@ -3,7 +3,7 @@ For instance Github use it's own variation of _Markdown-here_, which itself is a
 
 ## Identing list items
 
-You need **3** white-space before the character to indent (_tab in_) a list item.
+You need **3 white-spaces** before the character to indent (_tab in_) a list item.
 
 ### Ordered list
 
