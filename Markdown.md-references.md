@@ -5,17 +5,56 @@ For instance Github use it's own variation of _Markdown-here_, which itself is a
 
 You need **3 white-spaces** before the character to indent (_tab in_) a list item.
 
+### Unordered list
+
+```
+* Item 1
+   * Item 1.a
+      * Item 1.a.1
+   * Item 1.b
+* Item 2
+```
+
+* Item 1
+   * Item 1.a
+      * Item 1.a.1
+   * Item 1.b
+* Item 2
+
 ### Ordered list
 
 You paste **the same** «`1. `» **at EVERY LINES**. The rendring engine will apply the proper number to each items.
 
 ```
 1. Item 1
+   1. Item 1.a
+      1. Item 1.a.1
+   1. Item 1.b
 1. Item 2
-   1. Item 2a
-   1. Item 2b
-1. Item 3
 ```
+
+1. Item 1
+   1. Item 1.a
+      1. Item 1.a.1
+   1. Item 1.b
+1. Item 2
+
+### Tables
+
+```
+thead > tr1 > th1 | thead > tr1 > th2
+:---: | ---
+tbody > tr1 > td1 | tbody > tr1 > td2
+`:---:`<br>Center aligned | `---`<br>Left aligned
+tbody > tr3 > td1 | tbody > tr3 > td2
+tbody > tr4 > td1 | tbody > tr4 > td2
+```
+thead > tr1 > th1 | thead > tr1 > th2
+:---: | ---
+tbody > tr1 > td1 | tbody > tr1 > td2
+`:---:`<br>Center aligned | `---`<br>Left aligned
+tbody > tr3 > td1 | tbody > tr3 > td2
+tbody > tr4 > td1 | tbody > tr4 > td2
 
 # Useful links
 
