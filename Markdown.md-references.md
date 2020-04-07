@@ -41,20 +41,20 @@ You paste **the same** «`1. `» **at EVERY LINES**. The rendring engine will ap
 
 ### `<table>` Data tables
 
-Markdown do allow some basic HTML tags like the `<h4>` in the following example:
+Markdown do allow some basic HTML tags like the `<h4>` in the following example.
 
 ```
 thead/tr1/th1 | thead/tr1/th2
 :---: | ---
 tbody/tr1/td1 | tbody/tr1/td2
-`:---:` <h4>Center aligned</h4> 050 bytes lôrem ïpsum dolor encore cinquante bytes | `---` <h4>Left aligned</h4> 050 bytes lôrem ïpsum dolor encore cinquante bytes
+`:---:` <h4>Center aligned</h4> 050 bytes lôrem ïpsum dolor encore cinquante bytes | `---` <h4>Left aligned within `<tbody>` only</h4> 050 bytes lôrem ïpsum dolor encore cinquante bytes
 tbody/tr3/td1 | tbody/tr3/td2
 tbody/tr4/td1 | tbody/tr4/td2
 ```
 thead/tr1/th1 | thead/tr1/th2
 :---: | ---
 tbody/tr1/td1 | tbody/tr1/td2
-`:---:` <h4>Center aligned</h4> 050 bytes lôrem ïpsum dolor encore cinquante bytes | `---` <h4>Left aligned</h4> 050 bytes lôrem ïpsum dolor encore cinquante bytes
+`:---:` <h4>Center aligned</h4> 050 bytes lôrem ïpsum dolor encore cinquante bytes | `---` <h4>Left aligned within `<tbody>` only</h4> 050 bytes lôrem ïpsum dolor encore cinquante bytes
 tbody/tr3/td1 | tbody/tr3/td2
 tbody/tr4/td1 | tbody/tr4/td2
 
