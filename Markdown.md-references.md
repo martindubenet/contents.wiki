@@ -1,8 +1,25 @@
 Markdown syntaxe are _slitly_ different depending on what platform your using it.
 For instance Github use it's own variation of _Markdown-here_, which itself is a variant of Markdown.
 
+## Identing list items
+
+You need **3** white-space before the character to indent (_tab in_) a list item.
+
+### Ordered list
+
+You paste **the same** «`1. `» **at EVERY LINES**. The rendring engine will apply the proper number to each items.
+
+```
+1. Item 1
+1. Item 2
+   1. Item 2a
+   1. Item 2b
+1. Item 3
+```
+
 # Useful links
 
+* [Mastering Github Markdown](https://guides.github.com/features/mastering-markdown/) : A guide specifically for Github's syntaxe.
 * [Markdown Syntax](https://daringfireball.net/projects/markdown/syntax) : John Gruber's document is a major reference.
 * [Awesome Markdown](https://github.com/mundimark/awesome-markdown) : A collection of awesome markdown goodies (libraries, services, editors, tools, cheatsheets, etc.) by Adam Pritchard.
 * [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#code) by Adam Pritchard.
