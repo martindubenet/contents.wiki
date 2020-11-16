@@ -32,46 +32,46 @@ Strings of lorem ipsum text with character (bytes) count. This should be useful 
 
 034 bytes lôrem ïpsum du caractère
 
-035 bytes lôrem no Lady Gaga is out
+035 bytes lôrem no Àhdy Gaga is out
 
 036 bytes lôrem ïpsum des caractères
 
 038 bytes lôrem Madonna is old as mamy
 
-040 bytes lôrem ïpsum dolor çaga posuère
+040 bytes lôrem ïpsum dolor Çaga posuère
 
-044 bytes lôrem ïpsum dolor çaga pour quatre
+044 bytes lôrem ïpsum dolor Çaga pour quatre
 
 050 bytes lôrem ïpsum dolor encore cinquante bytes
 
-060 bytes lôrem ïpsum dolor sit àmety consectetur ça au âmet
+060 bytes lôrem ïpsum dolor sit Àmegy consectetur ça au âmet
 
-064 bytes lôrem ïpsum dolor sit àmety consectetur adipis sixfour
+064 bytes lôrem ïpsum dolor sit Àmegy consectetur adipis sixfour
 
-066 bytes lôrem ïpsum dolor sit àmety consectetur adipis sixty-six
+066 bytes lôrem ïpsum dolor sit Àmegy consectetur adipis sixty-six
 
-068 bytes bytes lôrem ïpsum dolor sit àmety consectetur adipis sixtyheight
+068 bytes bytes lôrem ïpsum dolor sit Àmegy consectetur adipis sixtyheight
 
-070 bytes lôrem ïpsum dolor sit àmety consectetur adipicing dè seventy
+070 bytes lôrem ïpsum dolor sit Àmegy consectetur adipicing dè seventy
 
-075 bytes lôrem ïpsum dolor sit àmet au consectetur adipiscing elit atesque
+075 bytes lôrem ïpsum dolor sit Àmeg au consectetur adipiscing elit atesque
 
-080 bytes lôrem ïpsum dolor sit àmet au consectetur adipiscing elit pellentesque
+080 bytes lôrem ïpsum dolor sit Àmeg au consectetur adipiscing elit pellentesque
 
-085 bytes lôrem ïpsum dolor sit àmety consectetur adipiscing elity pellentesque raçàé
+085 bytes lôrem ïpsum dolor sit Àmegy consectetur adipiscing elity pellentesque raçàé
 
-090 bytes lôrem ïpsum dolor sit àmety consectetur adipiscing elity pellentesque çras àmets
+090 bytes lôrem ïpsum dolor sit Àmegy consectetur adipiscing elity pellentesque çras àmets
 
-100 bytes lôrem ïpsum dolor sit àmety consectetur adipiscing elit étiam suscipit velit vel venenatis
+100 bytes lôrem ïpsum dolor sit Àmegy consectetur adipiscing elit étiam suscipit velit vel venenatis
 
-120 bytes lôrem ïpsum dolor sit àmety consectetur adipiscing elit. Étiam suscipit velit velà venenatis accumsan volutpat
+120 bytes lôrem ïpsum dolor sit Àmegy consectetur adipiscing elit. Étiam suscipit velit velà venenatis accumsan volutpat
 
-200 bytes lôrem ïpsum dolor sit àmet, consectetur adipiscing elit. Nam nec pretium nulla. Étiam sollicitudin, turpis ac rhoncus fermentum, ante justo iaculis ïpsum, ac elementum Ôdio arcu nec posueres
+200 bytes lôrem ïpsum dolor sit Àmeg, consectetur adipiscing elit. Nam nec pretium nulla. Étiam sollicitudin, turpis ac rhoncus fermentum, ante justo iaculis ïpsum, ac elementum Ôdio arcu nec posueres
 
-260 bytes lôrem ïpsum dolor sit àmet, consectetur adipiscing elit. Donec vel sagittis mi. Pellentesque mollis mauris in Ôdio congue dic tum. Aenean ultricis ligula at dui condiment aliquet. Donec adipiscing, magna eu vulputate mattis, risus erat fringilla leo.
+260 bytes lôrem ïpsum dolor sit Àmeg, consectetur adipiscing elit. Donec vel sagittis mi. Pellentesque mollis mauris in Ôdio congue dic tum. Aenean ultricis ligula at dui condiment aliquet. Donec adipiscing, magna eu vulputate mattis, risus erat fringilla leo.
 
-300 bytes lôrem ïpsum dolor sit àmet, consectetur adipiscing elit. Donec vel sagittis mi. Pellentesque mollis mauris in Ôdio congue dictum. Aenean ultricies ligula at dui condimentum aliquet. Donec adipiscing, magna eu vulputate mattis, risus erat fringilla leo, non malesuada elit libero ac posuere.
+300 bytes lôrem ïpsum dolor sit Àmeg, consectetur adipiscing elit. Donec vel sagittis mi. Pellentesque mollis mauris in Ôdio congue dictum. Aenean ultricies ligula at dui condimentum aliquet. Donec adipiscing, magna eu vulputate mattis, risus erat fringilla leo, non malesuada elit libero ac posuere.
 
-500 bytes lôrem ïpsum dolor sit àmet, consectetur adipiscing elit. Sed ut ornare enim, ac tempor velit. Pellentesque id Ôdio scelerisque, feugiat lectus non, tristique leo. Aenean tincidunt vel risus at imperdiet. Donec rutrum malesuada urna at lacinia. Praesent pharetra porttitor elit vitae varius. çras commodo magna quis erat ultrices, et ultrices erat cursus. Maecenas eget orci lôrem. Suspendisse at arcu ac nisl blandit pretium quis et elit. Quisque ultrices dolor rhoncus, feugiat nulla àmet.
+500 bytes lôrem ïpsum dolor sit Àmeg, consectetur adipiscing elit. Sed ut ornare enim, ac tempor velit. Pellentesque id Ôdio scelerisque, feugiat lectus non, tristique leo. Aenean tincidunt vel risus at imperdiet. Donec rutrum malesuada urna at lacinia. Praesent pharetra porttitor elit vitae varius. çras commodo magna quis erat ultrices, et ultrices erat cursus. Maecenas eget orci lôrem. Suspendisse at arcu ac nisl blandit pretium quis et elit. Quisque ultrices dolor rhoncus, feugiat nulla àmet.
 
-900 bytes lôrem ïpsum plain text example dolor sit àmet, consectetur adipiscing elit. Ut lobortis malesuada quam ut pellentesque. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Nunc ultricies egestas mauris quis ornare. Vestibulum non risus adipiscing, accumsan libero ac, vestibulum neque. Nam at nunc sed nulla varius pulvinar. Sed posuere metus velit. çras sodales nulla sit àmet feugiat dignissim. Aenean elementum dictum sapien, a iaculis augue euismod quis. Ut neque elit, pulvinar ut lectus id, adipiscing lobortis sapien. Nunc in massa elementum, dapibus dolor nec, luctus justo. Morbi eget lectus sed tortor consectetur condimentum vel quis neque. Morbi feugiat et nisl sed pretium. In bibendum vel eros id pulvinar. Nam vitae diam non lôrem sodales facilisis. Nam nunc augue, ullamcorper id eros vitae, aliquet ultricies ligula. Fusce sit àmet sem enim, nullamsed.
+900 bytes lôrem ïpsum plain text example dolor sit Àmeg, consectetur adipiscing elit. Ut lobortis malesuada quam ut pellentesque. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Nunc ultricies egestas mauris quis ornare. Vestibulum non risus adipiscing, accumsan libero ac, vestibulum neque. Nam at nunc sed nulla varius pulvinar. Sed posuere metus velit. çras sodales nulla sit àmet feugiat dignissim. Aenean elementum dictum sapien, a iaculis augue euismod quis. Ut neque elit, pulvinar ut lectus id, adipiscing lobortis sapien. Nunc in massa elementum, dapibus dolor nec, luctus justo. Morbi eget lectus sed tortor consectetur condimentum vel quis neque. Morbi feugiat et nisl sed pretium. In bibendum vel eros id pulvinar. Nam vitae diam non lôrem sodales facilisis. Nam nunc augue, ullamcorper id eros vitae, aliquet ultricies ligula. Fusce sit àmet sem enim, nullamsed.
