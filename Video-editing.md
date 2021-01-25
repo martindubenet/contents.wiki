@@ -11,6 +11,8 @@
 7. Click _**Start**_ button.
 8. Your done.
 
+| [How to rip audio from YouTube video using VLC](https://www.online-tech-tips.com/google-softwaretips/how-to-rip-audio-from-youtube/) |
+| --- |
 
 ## Reverting a video to make it play backward (on Windows OS)
 
