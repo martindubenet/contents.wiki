@@ -27,9 +27,11 @@
 
 ## Screencast
 
-> _**macOS** users can use the native [app **Quicktime** to capture their screens](https://support.apple.com/en-ca/guide/quicktime-player/qtp97b08e666/mac) on `.mov` vidéo file._
-
-* [CamStudio.org](http://camstudio.org/) : Free open source (_OS: Windows only_)
-* [Open Broadcaster Software (OBS)](https://obsproject.com/download) : Free open source.
-* [ScreenToGif.com](https://www.screentogif.com/)
+* Apple
+   * macOS : [**Quicktime** app to record their screens](https://support.apple.com/en-ca/guide/quicktime-player/qtp97b08e666/mac) on `.mov` video file.
+   * iOS and ipadOS : [Enable screen recording on your iPhone, iPad or iPod touch](https://support.apple.com/en-gb/HT207935).
+* Windows
+   * [CamStudio.org](http://camstudio.org/) : Free open source (_OS: Windows only_)
+   * [Open Broadcaster Software (OBS)](https://obsproject.com/download) : Free open source.
+   * [ScreenToGif.com](https://www.screentogif.com/)
 
