@@ -1,4 +1,4 @@
-Welcome to my wiki for <q>**Content Editing**</q>
+Welcome to my personnal notes regarding <q>**Content Editing**</q>
 
 ***
 
