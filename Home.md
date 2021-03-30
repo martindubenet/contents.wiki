@@ -8,6 +8,7 @@
 
 * [DeepL Translator](https://www.deepl.com/) for **Windows** OS and/or [Linguee](https://www.linguee.com/) for **iOS or Android** OS devices, both are German made products that translate many European languages for free in. They do offer an optional payed _PRO_ version but it is not required.
 * [Le grand dictionnaire terminologique](), or _GDT_, is an official product of the Government of Québec agency « _Office de la langue française_ » which is very good at proposing the equivalence of English technical terms in the **official** (_you can't get more official than that_) **French Canadian** (fr_CA) language, which in many cases contains fewer semantic English words than the French of France (fr_FR).
+* [PoEdit](https://poedit.net/) : Translation editor for `.po` files.
 
 ## HTML editing
 
@@ -24,11 +25,9 @@
 
 * [Irfan View](https://www.irfanview.com/) : Allow batch converting of Google's `.webp` picture files.
 
-## Translating
-
-* [PoEdit](https://poedit.net/) : Translation editor for `.po` files.
-
 ## Screencast
+
+> _**macOS** users can use the native app **Quicktime** to capture their screens on `.mov` vidéo file._
 
 * [CamStudio.org](http://camstudio.org/) : Free open source (_OS: Windows only_)
 * [Open Broadcaster Software (OBS)](https://obsproject.com/download) : Free open source.
