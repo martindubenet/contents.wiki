@@ -1,10 +1,6 @@
-Welcome to my personnal notes regarding <q>**Content Editing**</q>
+# _Welcome to my personnal notes regarding <q>_Content Editing_</q>_
 
-***
-
-# Apps for content editors
-
-## Writting
+## Text writting
 
 * [Typora.io](https://typora.io/) : Is a **free** [Markdown.md](/martindubenet/contents/wiki/Markdown.md-references) file editor for all OS (Windows, Linux & BETA MacOS).
 
