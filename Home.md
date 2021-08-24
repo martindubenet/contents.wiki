@@ -1,4 +1,4 @@
-# _Welcome to my personnal notes regarding <q>_Content Editing_</q>_
+# _Welcome to my personnal notes regarding <q>_Content Design_</q>_
 
 ### Text writting
 
