@@ -14,10 +14,14 @@
 * [Le grand dictionnaire terminologique](), or _GDT_, is an official product of the Government of Québec agency « _Office de la langue française_ » which is very good at proposing the equivalence of English technical terms in the **official** (_you can't get more official than that_) **French Canadian** (fr_CA) language, which in many cases contains fewer semantic English words than the French of France (fr_FR).
 * [PoEdit](https://poedit.net/) : Translation editor for `.po` files.
 
+&nbsp;
+
 ## HTML editing
 
 * [Microsoft Visual Studio Code](https://github.com/smartdub/wed-dev/wiki/app:-Visual-Studio-Code) : Lite source code editor.
 * [Sublime Text](https://www.sublimetext.com/) : Open source code editor.
+
+&nbsp;
 
 ## Image editing
 
@@ -28,6 +32,8 @@
 ### Images conversion (photos and videos)
 
 * [Irfan View](https://www.irfanview.com/) : Allow batch converting of Google's `.webp` picture files.
+
+&nbsp;
 
 ## Screencast
 
