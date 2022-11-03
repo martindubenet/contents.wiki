@@ -40,13 +40,20 @@
 1. [Stardos Stencil](https://fonts.google.com/specimen/Stardos+Stencil/glyphs)
 
 ### Serif classics
+1. Courrier New (_css =_ `"Courrier New"`)
 1. [EB Garamond](https://fonts.google.com/specimen/EB+Garamond/glyphs)
 1. [Libre Baskerville](https://fonts.google.com/specimen/Libre+Baskerville/glyphs)
 1. Georgia
 1. Times New Roman (_css =_ `"Times New Roman"`)
 
 ### Sans-Serif classics
+1. Arial
 1. [Consolas](https://learn.microsoft.com/en-us/typography/font-list/consolas) (_Microsoft_ [$](https://www.myfonts.com/collections/consolas-font-microsoft-corporation))
+1. Helvetica ( $)
+1. Verdana
+
+### Vintage typewriter
+1. Courrier New (_css =_ `"Courrier New"`)
 
 ### Event related
 1. ~Spring flowers~
@@ -61,6 +68,7 @@ The following fonts are safe to use across all Operation Systems; Android, iOS, 
 
 1. Andale Mono (_css =_ `"Andale Mono"`)
 1. Arial
+1. Courrier New (_css =_ `"Courrier New"`)
 1. Georgia
 1. Impact
 1. Times New Roman (_css =_ `"Times New Roman"`)
