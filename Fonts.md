@@ -40,13 +40,13 @@
 1. [Stardos Stencil](https://fonts.google.com/specimen/Stardos+Stencil/glyphs)
 
 ### Serif classics
-1. Baskerville 
 1. [EB Garamond](https://fonts.google.com/specimen/EB+Garamond/glyphs)
+1. [Libre Baskerville](https://fonts.google.com/specimen/Libre+Baskerville/glyphs)
 1. Georgia
 1. Times New Roman (_css =_ `"Times New Roman"`)
 
 ### Sans-Serif classics
-1. [Consolas](https://learn.microsoft.com/en-us/typography/font-list/consolas) (_Microsoft_)
+1. [Consolas](https://learn.microsoft.com/en-us/typography/font-list/consolas) (_Microsoft_ [$](https://www.myfonts.com/collections/consolas-font-microsoft-corporation))
 
 ### Event related
 1. ~Spring flowers~
