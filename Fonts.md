@@ -2,7 +2,8 @@
 |:---:|:---:|:---:|:---:|:---:|
 | ![Commun terms](https://fonts.gstatic.com/s/img/knowledge/modules/introducing_type/lessons/an_overview_of_latin_type_anatomy/images/an_overview_of_latin_type_anatomy_1_439626857.svg) | ![Height ascenders VS descenders](https://fonts.gstatic.com/s/img/knowledge/modules/introducing_type/lessons/an_overview_of_latin_type_anatomy/images/an_overview_of_latin_type_anatomy_2_439626857.svg) | ![Letter details](https://fonts.gstatic.com/s/img/knowledge/modules/introducing_type/lessons/an_overview_of_latin_type_anatomy/images/thumbnail_439626857.svg) | ![Diacritics](https://fonts.gstatic.com/s/img/knowledge/glossary/terms/diacritic_accent_marks/images/thumbnail_411126311.svg) | ![Apostrophes](https://fonts.gstatic.com/s/img/knowledge/modules/introducing_type/lessons/exploring_punctuation/images/1.3.1_411126311.svg)
 
-> Goole Fonts knowledge sharing: « [_Latin type anatomy_](https://fonts.google.com/knowledge/introducing_type/an_overview_of_latin_type_anatomy) », « [_Exploring typeface weights_](https://fonts.google.com/knowledge/choosing_type/exploring_typefaces_with_multiple_weights_or_grades) », « [_Punctuation_](https://fonts.google.com/knowledge/introducing_type/exploring_punctuation) », « [_Typographic classifications_](https://fonts.google.com/knowledge/introducing_type/making_sense_of_typographic_classifications) », « [_Diacritics_](https://fonts.google.com/knowledge/glossary/diacritic_accent_marks) »
+> Goole Fonts knowledge sharing: « [_Latin type anatomy_](https://fonts.google.com/knowledge/introducing_type/an_overview_of_latin_type_anatomy) », « [_Exploring typeface weights_](https://fonts.google.com/knowledge/choosing_type/exploring_typefaces_with_multiple_weights_or_grades) », « [_Punctuation_](https://fonts.google.com/knowledge/introducing_type/exploring_punctuation) », « [_Typographic classifications_](https://fonts.google.com/knowledge/introducing_type/making_sense_of_typographic_classifications) », « [_Diacritics_](https://fonts.google.com/knowledge/glossary/diacritic_accent_marks) ».<br/>
+> Also Microsoft offer a complete [Typography documentation](https://learn.microsoft.com/en-us/typography/).
 
 &nbsp;
 
@@ -26,16 +27,24 @@
 
 ## Style
 
-### Classy forever
-
 ### Computer pixels
 1. [Silkscreen](https://fonts.google.com/specimen/Silkscreen/glyphs)
 
 ### Large
 1. [Montserrat](https://fonts.google.com/specimen/Montserrat/glyphs)
+1. Verdana
 
 ### Rustic military
 1. [Stardos Stencil](https://fonts.google.com/specimen/Stardos+Stencil/glyphs)
+
+### Serif classics
+1. Baskerville 
+1. [EB Garamond](https://fonts.google.com/specimen/EB+Garamond/glyphs)
+1. Georgia
+1. Times New Roman (_css =_ `"Times New Roman"`)
+
+### Sans-Serif classics
+1. [Consolas](https://learn.microsoft.com/en-us/typography/font-list/consolas) (_Microsoft_)
 
 ### Event related
 1. ~Spring flowers~
@@ -54,3 +63,4 @@ The following fonts are safe to use across all Operation Systems; Android, iOS, 
 1. Impact
 1. Times New Roman (_css =_ `"Times New Roman"`)
 1. Trebuchet MS (_css =_ `"Trebuchet MS"`)
+1. Verdana
