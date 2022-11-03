@@ -1,3 +1,11 @@
+|Commun specifications | Latin specificities | Latin script | Diacritics
+|:---:|:---:|:---:|:---:|
+| ![Ascenders and Descenders](https://fonts.gstatic.com/s/img/knowledge/modules/introducing_type/lessons/an_overview_of_latin_type_anatomy/images/an_overview_of_latin_type_anatomy_1_439626857.svg) | ![Latin particularities](https://fonts.gstatic.com/s/img/knowledge/modules/introducing_type/lessons/an_overview_of_latin_type_anatomy/images/an_overview_of_latin_type_anatomy_2_439626857.svg) | ![Latin script](https://fonts.gstatic.com/s/img/knowledge/modules/introducing_type/lessons/an_overview_of_latin_type_anatomy/images/thumbnail_439626857.svg) | ![Diacritics](https://fonts.gstatic.com/s/img/knowledge/glossary/terms/diacritic_accent_marks/images/thumbnail_411126311.svg)
+
+> Goole Fonts knowledge sharing: « [_Latin type anatomy_](https://fonts.google.com/knowledge/introducing_type/an_overview_of_latin_type_anatomy) », « [_Exploring typeface weights_](https://fonts.google.com/knowledge/choosing_type/exploring_typefaces_with_multiple_weights_or_grades) », « [_Punctuation_](https://fonts.google.com/knowledge/introducing_type/exploring_punctuation) », « [_Typographic classifications_](https://fonts.google.com/knowledge/introducing_type/making_sense_of_typographic_classifications) », « [_Diacritics_](https://fonts.google.com/knowledge/glossary/diacritic_accent_marks) »
+
+&nbsp;
+
 # Great web fonts for
 
 &nbsp;
@@ -18,12 +26,22 @@
 
 ## Style
 
+### Classy forever
+
 ### Computer pixels
 1. [Silkscreen](https://fonts.google.com/specimen/Silkscreen/glyphs)
+
+### Large
+1. [Montserrat](https://fonts.google.com/specimen/Montserrat/glyphs)
 
 ### Rustic military
 1. [Stardos Stencil](https://fonts.google.com/specimen/Stardos+Stencil/glyphs)
 
+### Event related
+1. ~Spring flowers~
+1. Scary Halloween
+   1. [Creepster](https://fonts.google.com/specimen/Creepster/glyphs)
+1. ~Snowy Xmast Winter~
 
 &nbsp;
 
