@@ -30,7 +30,7 @@
 ### Computer pixels
 1. [Silkscreen](https://fonts.google.com/specimen/Silkscreen/glyphs)
 
-### Large
+### Large spacing
 1. [Lexend Exa](https://fonts.google.com/specimen/Lexend+Exa/glyphs)
 1. [Lexend Giga](https://fonts.google.com/specimen/Lexend+Giga/glyphs)
 1. [Montserrat](https://fonts.google.com/specimen/Montserrat/glyphs)
