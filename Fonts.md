@@ -1,12 +1,20 @@
 # Great web fonts for
 
+&nbsp;
+
 ## Accessibility
 
 1. [Atkinson Hyperlegible](https://fonts.google.com/specimen/Atkinson+Hyperlegible)
 1. [Lexend](https://fonts.google.com/specimen/Lexend)
 
+
+&nbsp;
+
 ## Material Design
 1. [Roboto](https://fonts.google.com/specimen/Roboto)
+
+
+&nbsp;
 
 ## Style
 
@@ -16,7 +24,12 @@
 ### Rustic military
 1. [Stardos Stencil](https://fonts.google.com/specimen/Stardos+Stencil)
 
-## Web safe accross OS (Windows, Mac & Linux)
+
+&nbsp;
+
+# OS safe fonts
+The following fonts are safe to use across all Operation Systems; Android, iOS, Linux, macOS and Windows.
+
 1. Andale Mono (_css =_ `"Andale Mono"`)
 1. Arial
 1. Georgia
