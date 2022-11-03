@@ -1,9 +1,16 @@
-|Commun terms | Height ascenders VS descenders | Letter details | Diacritics (_accents_) | Apostrophes
-|:---:|:---:|:---:|:---:|:---:|
-| ![Commun terms](https://fonts.gstatic.com/s/img/knowledge/modules/introducing_type/lessons/an_overview_of_latin_type_anatomy/images/an_overview_of_latin_type_anatomy_1_439626857.svg) | ![Height ascenders VS descenders](https://fonts.gstatic.com/s/img/knowledge/modules/introducing_type/lessons/an_overview_of_latin_type_anatomy/images/an_overview_of_latin_type_anatomy_2_439626857.svg) | ![Letter details](https://fonts.gstatic.com/s/img/knowledge/modules/introducing_type/lessons/an_overview_of_latin_type_anatomy/images/thumbnail_439626857.svg) | ![Diacritics](https://fonts.gstatic.com/s/img/knowledge/glossary/terms/diacritic_accent_marks/images/thumbnail_411126311.svg) | ![Apostrophes](https://fonts.gstatic.com/s/img/knowledge/modules/introducing_type/lessons/exploring_punctuation/images/1.3.1_411126311.svg)
+_**Goole Fonts**_ knowledge sharing: « [`—` _em dash unit_](https://fonts.google.com/knowledge/glossary/em) », « [_Latin type anatomy_](https://fonts.google.com/knowledge/introducing_type/an_overview_of_latin_type_anatomy) », « [_Exploring typeface weights_](https://fonts.google.com/knowledge/choosing_type/exploring_typefaces_with_multiple_weights_or_grades) », « [_Punctuation_](https://fonts.google.com/knowledge/introducing_type/exploring_punctuation) », « [_Typographic classifications_](https://fonts.google.com/knowledge/introducing_type/making_sense_of_typographic_classifications) », « [_Diacritics_](https://fonts.google.com/knowledge/glossary/diacritic_accent_marks) », « [_Blurry halation_](https://fonts.google.com/knowledge/choosing_type/exploring_typefaces_with_multiple_weights_or_grades#using-weights-or-grades-for-readability) », « [_Variable fonts_](https://fonts.google.com/knowledge/using_variable_fonts_on_the_web) » or new [Material Symbols](https://fonts.google.com/icons?icon.set=Material+Symbols) that we can adjust with [variables](https://fonts.google.com/knowledge/glossary/material_symbols).
 
-> _**Goole Fonts**_ knowledge sharing: « [`—` _em dash unit_](https://fonts.google.com/knowledge/glossary/em) », « [_Latin type anatomy_](https://fonts.google.com/knowledge/introducing_type/an_overview_of_latin_type_anatomy) », « [_Exploring typeface weights_](https://fonts.google.com/knowledge/choosing_type/exploring_typefaces_with_multiple_weights_or_grades) », « [_Punctuation_](https://fonts.google.com/knowledge/introducing_type/exploring_punctuation) », « [_Typographic classifications_](https://fonts.google.com/knowledge/introducing_type/making_sense_of_typographic_classifications) », « [_Diacritics_](https://fonts.google.com/knowledge/glossary/diacritic_accent_marks) », « [_Blurry halation_](https://fonts.google.com/knowledge/choosing_type/exploring_typefaces_with_multiple_weights_or_grades#using-weights-or-grades-for-readability) ».<br/>
-> Also _**Microsoft**_ offer a complete [Typography documentation](https://learn.microsoft.com/en-us/typography/).
+|Commun terms | Height ascenders VS descenders | Letter details
+|:---:|:---:|:---:|
+| ![Commun terms](https://fonts.gstatic.com/s/img/knowledge/modules/introducing_type/lessons/an_overview_of_latin_type_anatomy/images/an_overview_of_latin_type_anatomy_1_439626857.svg) | ![Height ascenders VS descenders](https://fonts.gstatic.com/s/img/knowledge/modules/introducing_type/lessons/an_overview_of_latin_type_anatomy/images/an_overview_of_latin_type_anatomy_2_439626857.svg) | ![Letter details](https://fonts.gstatic.com/s/img/knowledge/modules/introducing_type/lessons/an_overview_of_latin_type_anatomy/images/thumbnail_439626857.svg)
+
+| Diacritics (_accents_) | Apostrophes | Material Symbols |
+|:---:|:---:|:---:|
+| ![Diacritics](https://fonts.gstatic.com/s/img/knowledge/glossary/terms/diacritic_accent_marks/images/thumbnail_411126311.svg) | ![Apostrophes](https://fonts.gstatic.com/s/img/knowledge/modules/introducing_type/lessons/exploring_punctuation/images/1.3.1_411126311.svg) | ![Material Symbols](https://fonts.gstatic.com/s/img/knowledge/glossary/terms/material_symbols/images/thumbnail_462178341.svg)
+
+> Also _**Microsoft**_ offers a complete [Typography documentation](https://learn.microsoft.com/en-us/typography/).
+
+
 
 &nbsp;
 
