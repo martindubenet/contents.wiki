@@ -1,4 +1,4 @@
-|Commun terms | Height ascenders VS descenders | Letter details | Diacritics (_accents_) | Apostrophes VS quotes
+|Commun terms | Height ascenders VS descenders | Letter details | Diacritics (_accents_) | Apostrophes
 |:---:|:---:|:---:|:---:|:---:|
 | ![Commun terms](https://fonts.gstatic.com/s/img/knowledge/modules/introducing_type/lessons/an_overview_of_latin_type_anatomy/images/an_overview_of_latin_type_anatomy_1_439626857.svg) | ![Height ascenders VS descenders](https://fonts.gstatic.com/s/img/knowledge/modules/introducing_type/lessons/an_overview_of_latin_type_anatomy/images/an_overview_of_latin_type_anatomy_2_439626857.svg) | ![Letter details](https://fonts.gstatic.com/s/img/knowledge/modules/introducing_type/lessons/an_overview_of_latin_type_anatomy/images/thumbnail_439626857.svg) | ![Diacritics](https://fonts.gstatic.com/s/img/knowledge/glossary/terms/diacritic_accent_marks/images/thumbnail_411126311.svg) | ![Apostrophes](https://fonts.gstatic.com/s/img/knowledge/modules/introducing_type/lessons/exploring_punctuation/images/1.3.1_411126311.svg)
 
