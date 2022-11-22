@@ -20,66 +20,96 @@ Also the new [_Material Symbols_](https://fonts.google.com/knowledge/glossary/ma
 
 &nbsp;
 
-## Accessibility
-
-1. [Atkinson Hyperlegible](https://fonts.google.com/specimen/Atkinson+Hyperlegible/glyphs)
-1. [Lexend](https://fonts.google.com/specimen/Lexend/glyphs)
+## Accessibility [⌝](https://fonts.google.com/share?selection.family=Atkinson%20Hyperlegible%7CLexend:wght@100;200;400;700)
+> [Atkinson Hyperlegible](https://fonts.google.com/specimen/Atkinson+Hyperlegible) —
+> [Lexend](https://fonts.google.com/specimen/Lexend)
 
 
 &nbsp;
 
 ## Material Design
-1. [Roboto](https://fonts.google.com/specimen/Roboto/glyphs)
+> [Roboto](https://fonts.google.com/specimen/Roboto)
+
+
+&nbsp;
+
+## Categories
+
+### Width
+#### Wide [⌝](https://fonts.google.com/share?selection.family=Lexend%20Exa:wght@200;400;700%7CLexend%20Giga:wght@200;400;700%7CMontserrat:wght@200;400;700)
+> [Lexend Exa](https://fonts.google.com/specimen/Lexend+Exa) —
+> [Lexend Giga](https://fonts.google.com/specimen/Lexend+Giga) —
+> [Montserrat](https://fonts.google.com/specimen/Montserrat) —
+> Verdana
+#### Narrow
+> [Abel](https://fonts.google.com/specimen/Abel)
+
+### Serif classics
+> "Courrier New" —
+> [EB Garamond](https://fonts.google.com/specimen/EB+Garamond) —
+> [Libre Baskerville](https://fonts.google.com/specimen/Libre+Baskerville) —
+> Georgia —
+> "Times New Roman"
+
+### Sans-Serif classics
+> Arial —
+> [Consolas](https://learn.microsoft.com/en-us/typography/font-list/consolas) (_Microsoft_ [$](https://www.myfonts.com/collections/consolas-font-microsoft-corporation)) —
+> Helvetica ( $) —
+> Verdana
+
 
 
 &nbsp;
 
 ## Style
 
-### Computer pixels
-1. [Silkscreen](https://fonts.google.com/specimen/Silkscreen/glyphs)
+### Cartoon dialogs (_Bandes dessinées_)
+> [Bangers](https://fonts.google.com/specimen/Bangers) —
+> [Bevan](https://fonts.google.com/specimen/Bevan) —
+> [Luckiest Guy](https://fonts.google.com/specimen/Luckiest+Guy)
 
-### Large spacing
-1. [Lexend Exa](https://fonts.google.com/specimen/Lexend+Exa/glyphs)
-1. [Lexend Giga](https://fonts.google.com/specimen/Lexend+Giga/glyphs)
-1. [Montserrat](https://fonts.google.com/specimen/Montserrat/glyphs)
-1. Verdana
+### Human hand
+
+#### Handdrawn
+> [Rubik Dirt](https://fonts.google.com/specimen/Rubik+Dirt)
+#### Handwritten
+> [Meddon](https://fonts.google.com/specimen/Meddon)
 
 ### Rustic military
-1. [Stardos Stencil](https://fonts.google.com/specimen/Stardos+Stencil/glyphs)
+> [Stardos Stencil](https://fonts.google.com/specimen/Stardos+Stencil)
 
-### Serif classics
-1. Courrier New (_css =_ `"Courrier New"`)
-1. [EB Garamond](https://fonts.google.com/specimen/EB+Garamond/glyphs)
-1. [Libre Baskerville](https://fonts.google.com/specimen/Libre+Baskerville/glyphs)
-1. Georgia
-1. Times New Roman (_css =_ `"Times New Roman"`)
-
-### Sans-Serif classics
-1. Arial
-1. [Consolas](https://learn.microsoft.com/en-us/typography/font-list/consolas) (_Microsoft_ [$](https://www.myfonts.com/collections/consolas-font-microsoft-corporation))
-1. Helvetica ( $)
-1. Verdana
+### Technology
+> [Bungee](https://fonts.google.com/specimen/Bungee) —
+> [Electrolize](https://fonts.google.com/specimen/Electrolize) —
+> [Quantico](https://fonts.google.com/specimen/Quantico) —
+#### Computer pixels
+> [Silkscreen](https://fonts.google.com/specimen/Silkscreen)
 
 ### Vintage typewriter
-1. Courrier New (_css =_ `"Courrier New"`)
+> Courrier New (_css =_ `"Courrier New"`)
 
 ### Event related
-1. ~Spring flowers~
+1. ~Spring flowers~ —
 1. Scary Halloween
-   1. [Creepster](https://fonts.google.com/specimen/Creepster/glyphs)
+   > [Creepster](https://fonts.google.com/specimen/Creepster)
 1. ~Snowy Xmast Winter~
 
 &nbsp;
 
 # OS safe fonts
-The following fonts are safe to use across all Operation Systems; Android, iOS, Linux, macOS and Windows.
+The following fonts are safe to use across **ALL Operation Systems** (_without loading them_) : Android, iOS, Linux, macOS and Windows.
 
-1. Andale Mono (_css =_ `"Andale Mono"`)
-1. Arial
-1. Courrier New (_css =_ `"Courrier New"`)
-1. Georgia
-1. Impact
-1. Times New Roman (_css =_ `"Times New Roman"`)
-1. Trebuchet MS (_css =_ `"Trebuchet MS"`)
-1. Verdana
+> `"Andale Mono"` —
+> `Arial` —
+> `"Courrier New"` —
+> `Georgia` —
+> `Impact` —
+> `"Times New Roman"` —
+> `"Trebuchet MS"` —
+> `Verdana`
+
+
+
+&nbsp;
+
+&nbsp;
