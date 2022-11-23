@@ -20,7 +20,7 @@ Also the new [_Material Symbols_](https://fonts.google.com/knowledge/glossary/ma
 
 &nbsp;
 
-## Accessibility   &nbsp;[⌝](https://fonts.google.com/share?selection.family=Atkinson%20Hyperlegible%7CLexend:wght@100;200;400;700)
+## Accessibility   [⌝](https://fonts.google.com/share?selection.family=Atkinson%20Hyperlegible%7CLexend:wght@100;200;400;700)
 > [Atkinson Hyperlegible](https://fonts.google.com/specimen/Atkinson+Hyperlegible) —
 > [Lexend](https://fonts.google.com/specimen/Lexend)
 
@@ -36,7 +36,7 @@ Also the new [_Material Symbols_](https://fonts.google.com/knowledge/glossary/ma
 ## Categories
 
 ### Width
-#### Wide  &nbsp;[⌝](https://fonts.google.com/share?selection.family=Lexend%20Exa:wght@200;400;700%7CLexend%20Giga:wght@200;400;700%7CMontserrat:wght@200;400;700)
+#### Wide  [⌝](https://fonts.google.com/share?selection.family=Lexend%20Exa:wght@200;400;700%7CLexend%20Giga:wght@200;400;700%7CMontserrat:wght@200;400;700)
 > [Lexend Exa](https://fonts.google.com/specimen/Lexend+Exa) —
 > [Lexend Giga](https://fonts.google.com/specimen/Lexend+Giga) —
 > [Montserrat](https://fonts.google.com/specimen/Montserrat) —
@@ -65,7 +65,7 @@ Also the new [_Material Symbols_](https://fonts.google.com/knowledge/glossary/ma
 
 ## Style
 
-### Cartoon dialogs (_Bandes dessinées_)   &nbsp;[⌝](https://fonts.google.com/share?selection.family=Bangers%7CBevan:ital@0;1%7CLuckiest%20Guy%7CMarhey)
+### Cartoon dialogs (_Bandes dessinées_)   [⌝](https://fonts.google.com/share?selection.family=Bangers%7CBevan:ital@0;1%7CLuckiest%20Guy%7CMarhey)
 > [Bangers](https://fonts.google.com/specimen/Bangers) —
 > [Bevan](https://fonts.google.com/specimen/Bevan) —
 > [Luckiest Guy](https://fonts.google.com/specimen/Luckiest+Guy) —
@@ -92,7 +92,7 @@ Also the new [_Material Symbols_](https://fonts.google.com/knowledge/glossary/ma
 
 
 ### Technology
-#### Terminals     &nbsp;[⌝](https://fonts.google.com/share?selection.family=Atkinson%20Hyperlegible%7CBungee%7CCoda:wght@400;800%7CElectrolize%7CLexend:wght@100;200;400;700%7COswald:wght@200;400;700%7CQuantico:wght@400;700%7CRoboto:wght@100;300;400;700)
+#### Terminals     [⌝](https://fonts.google.com/share?selection.family=Atkinson%20Hyperlegible%7CBungee%7CCoda:wght@400;800%7CElectrolize%7CLexend:wght@100;200;400;700%7COswald:wght@200;400;700%7CQuantico:wght@400;700%7CRoboto:wght@100;300;400;700)
 > [Bungee](https://fonts.google.com/specimen/Bungee) —
 > [Coda](https://fonts.google.com/specimen/Coda) —
 > [Electrolize](https://fonts.google.com/specimen/Electrolize) —
