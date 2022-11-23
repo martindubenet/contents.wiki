@@ -98,7 +98,7 @@ Also the new [_Material Symbols_](https://fonts.google.com/knowledge/glossary/ma
 > [Electrolize](https://fonts.google.com/specimen/Electrolize) —
 > [Oswald](https://fonts.google.com/specimen/Oswald) —
 > [Quantico](https://fonts.google.com/specimen/Quantico)
-#### Computer pixels    &nbsp;[⌝](https://fonts.google.com/share?selection.family=Atkinson%20Hyperlegible%7CMonofett%7CSilkscreen)
+#### Computer pixels    &nbsp;[⌝](https://fonts.google.com/share?selection.family=Monofett%7CSilkscreen)
 > [Monofett](https://fonts.google.com/specimen/Monofett) —
 > [Silkscreen](https://fonts.google.com/specimen/Silkscreen)
 
