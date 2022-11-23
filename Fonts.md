@@ -92,14 +92,14 @@ Also the new [_Material Symbols_](https://fonts.google.com/knowledge/glossary/ma
 
 
 ### Technology
-#### Terminals   &nbsp;[⌝](https://fonts.google.com/share?selection.family=Atkinson%20Hyperlegible%7CBungee%7CCoda:wght@400;800%7CElectrolize%7CLexend:wght@100;200;400;700%7CMonofett%7COswald:wght@200;400;700%7CQuantico:wght@400;700%7CRoboto:wght@100;300;400;700)
+#### Terminals     &nbsp;[⌝](https://fonts.google.com/share?selection.family=Atkinson%20Hyperlegible%7CBungee%7CCoda:wght@400;800%7CElectrolize%7CLexend:wght@100;200;400;700%7COswald:wght@200;400;700%7CQuantico:wght@400;700%7CRoboto:wght@100;300;400;700)
 > [Bungee](https://fonts.google.com/specimen/Bungee) —
 > [Coda](https://fonts.google.com/specimen/Coda) —
 > [Electrolize](https://fonts.google.com/specimen/Electrolize) —
-> [Monofett](https://fonts.google.com/specimen/Monofett) —
 > [Oswald](https://fonts.google.com/specimen/Oswald) —
-> [Quantico](https://fonts.google.com/specimen/Quantico) —
-#### Computer pixels
+> [Quantico](https://fonts.google.com/specimen/Quantico)
+#### Computer pixels    &nbsp;[⌝](https://fonts.google.com/share?selection.family=Atkinson%20Hyperlegible%7CMonofett%7CSilkscreen)
+> [Monofett](https://fonts.google.com/specimen/Monofett) —
 > [Silkscreen](https://fonts.google.com/specimen/Silkscreen)
 
 ### Vintage typewriter
