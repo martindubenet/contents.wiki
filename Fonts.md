@@ -20,7 +20,7 @@ Also the new [_Material Symbols_](https://fonts.google.com/knowledge/glossary/ma
 
 &nbsp;
 
-## Accessibility [⌝](https://fonts.google.com/share?selection.family=Atkinson%20Hyperlegible%7CLexend:wght@100;200;400;700)
+## Accessibility   &nbsp;[⌝](https://fonts.google.com/share?selection.family=Atkinson%20Hyperlegible%7CLexend:wght@100;200;400;700)
 > [Atkinson Hyperlegible](https://fonts.google.com/specimen/Atkinson+Hyperlegible) —
 > [Lexend](https://fonts.google.com/specimen/Lexend)
 
@@ -36,18 +36,20 @@ Also the new [_Material Symbols_](https://fonts.google.com/knowledge/glossary/ma
 ## Categories
 
 ### Width
-#### Wide [⌝](https://fonts.google.com/share?selection.family=Lexend%20Exa:wght@200;400;700%7CLexend%20Giga:wght@200;400;700%7CMontserrat:wght@200;400;700)
+#### Wide  &nbsp;[⌝](https://fonts.google.com/share?selection.family=Lexend%20Exa:wght@200;400;700%7CLexend%20Giga:wght@200;400;700%7CMontserrat:wght@200;400;700)
 > [Lexend Exa](https://fonts.google.com/specimen/Lexend+Exa) —
 > [Lexend Giga](https://fonts.google.com/specimen/Lexend+Giga) —
 > [Montserrat](https://fonts.google.com/specimen/Montserrat) —
 > Verdana
 #### Narrow
-> [Abel](https://fonts.google.com/specimen/Abel)
+> [Abel](https://fonts.google.com/specimen/Abel) —
+> [Antonio](https://fonts.google.com/specimen/Antonio)
 
 ### Serif classics
 > "Courrier New" —
 > [EB Garamond](https://fonts.google.com/specimen/EB+Garamond) —
 > [Libre Baskerville](https://fonts.google.com/specimen/Libre+Baskerville) —
+> [Patua One](https://fonts.google.com/specimen/Patua+One) —
 > Georgia —
 > "Times New Roman"
 
@@ -63,30 +65,45 @@ Also the new [_Material Symbols_](https://fonts.google.com/knowledge/glossary/ma
 
 ## Style
 
-### Cartoon dialogs (_Bandes dessinées_)
+### Cartoon dialogs (_Bandes dessinées_)   &nbsp;[⌝](https://fonts.google.com/share?selection.family=Bangers%7CBevan:ital@0;1%7CLuckiest%20Guy%7CMarhey)
 > [Bangers](https://fonts.google.com/specimen/Bangers) —
 > [Bevan](https://fonts.google.com/specimen/Bevan) —
-> [Luckiest Guy](https://fonts.google.com/specimen/Luckiest+Guy)
+> [Luckiest Guy](https://fonts.google.com/specimen/Luckiest+Guy) —
+> [Marhey](https://fonts.google.com/specimen/Marhey)
+
+### Disco
+> [Monoton](https://fonts.google.com/specimen/Monoton)
 
 ### Human hand
 
 #### Handdrawn
 > [Rubik Dirt](https://fonts.google.com/specimen/Rubik+Dirt)
 #### Handwritten
+> [Amatic SC](https://fonts.google.com/specimen/Amatic+SC) —
 > [Meddon](https://fonts.google.com/specimen/Meddon)
 
 ### Rustic military
 > [Stardos Stencil](https://fonts.google.com/specimen/Stardos+Stencil)
 
+### Rounded Serif
+> [Comfortaa](https://fonts.google.com/specimen/Comfortaa) —
+> [Corben](https://fonts.google.com/specimen/Corben) —
+> [Coustard](https://fonts.google.com/specimen/Coustard)
+
+
 ### Technology
 > [Bungee](https://fonts.google.com/specimen/Bungee) —
+> [Coda](https://fonts.google.com/specimen/Coda) —
 > [Electrolize](https://fonts.google.com/specimen/Electrolize) —
+> [Monofett](https://fonts.google.com/specimen/Monofett) —
+> [Oswald](https://fonts.google.com/specimen/Oswald) —
 > [Quantico](https://fonts.google.com/specimen/Quantico) —
 #### Computer pixels
 > [Silkscreen](https://fonts.google.com/specimen/Silkscreen)
 
 ### Vintage typewriter
-> Courrier New (_css =_ `"Courrier New"`)
+> Courrier New (_css =_ `"Courrier New"`) —
+> [Cutive Mono](https://fonts.google.com/specimen/Cutive+Mono)
 
 ### Event related
 1. ~Spring flowers~ —
