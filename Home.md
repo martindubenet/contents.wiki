@@ -25,9 +25,11 @@
 
 ## Image editing
 
+* [Draw.io](https://draw.io/) : Create diagrams exportable as SVG files.
+* [Figma](https://figma.com) : Vectorial drawing app. Same interactive mockup design tool as _ADOBE XD_ but free.
 * [Greenshot](http://getgreenshot.org/) : Screenshot capture and edit tool, perfect to anotation (_OS: Windows only_).
 * [Gimp](https://www.gimp.org/downloads/) : Open source photo editor _à la Photoshop_.
-* [InkScape](http://www.inkscape.org/) : Vertorial drawing app. Great vector graphic design for clean SVG files.
+* [InkScape](http://www.inkscape.org/) : Vectorial drawing app. Great vector graphic design for clean SVG files.
 
 ### Images conversion (photos and videos)
 
