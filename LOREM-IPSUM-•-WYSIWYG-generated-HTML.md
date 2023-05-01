@@ -4,12 +4,12 @@
 
 # WYSIWYG generated HTML
 
-Dear web site developers,
+> _Dear web site developers,<br/>This **temporary text is part of the _WYSIWYG editor_** and was `copy/pasted` here to get text for testing the content layout of your site before _content editors_ have access to your CMS._
+>
+> | Just `Copy/Paste` the following block of code within the *HTML view* of your WYSIWYG frame. |
+> | --- |
 
-This **temporary text is part of the _WYSIWYG editor_** and was `copy/pasted` here to get text for testing the content layout of your site before _content editors_ have access to your CMS.
-
-| Just `Copy/Paste` the following block of code within the *HTML view* of your WYSIWYG frame. |
-| --- |
+&nbsp;
 
     <!-- ==== WYSIWYG placeholder begins ========================= -->
         <p>This <strong title="Strong (or bold) tag &lt;strong&gt;">temporary text is part of the <em title="Emphasis (or italic) tag &lt;em&gt;">WYSIWYG editor</em></strong> and was <kbd title="Keyboard tag &lt;kbd&gt;">copy/pasted</kbd> here to get text for testing the content layout of this site before <q title="Quote tag &lt;q&gt;">content editors</q> have access to your CMS.</p>
