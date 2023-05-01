@@ -1,6 +1,7 @@
-**Lorem ipsum** &#91;&nbsp; _Byte counted strings_  &nbsp;&#93;&#91;&nbsp; [WYSIWYG generated HTML](/martindubenet/contents/wiki/LOREM-IPSUM-•-WYSIWYG-generated-HTML)  &nbsp;&#93;
+&#91;&nbsp; _Byte counted strings_  &nbsp;&#93;&#91;&nbsp; [WYSIWYG generated HTML](/martindubenet/contents/wiki/LOREM-IPSUM-•-WYSIWYG-generated-HTML)  &nbsp;&#93;
 
 &nbsp;
+
 
 Strings of lorem ipsum text with character (bytes) count. This should be useful for *graphic designer* and *content editors*.
 
