@@ -3,9 +3,9 @@
 &nbsp;
 
 
-Strings of lorem ipsum text with character (bytes) count. This should be useful for *graphic designer* and *content editors*.
+# Byte counted strings
 
-> Note: _The same strings displayed as PHP variables are [available here](https://github.com/martindubenet/wed-dev/wiki/Lorem-ipsum-strings)._
+Strings of lorem ipsum text with character (bytes) count. This should be useful for *graphic designer* and *content editors*. _Also available [as PHP variables here](https://github.com/martindubenet/wed-dev/wiki/Lorem-ipsum-strings)._
 
 ![Lorem ipsum icon](https://i.imgur.com/mVDxgP7.png)
 
