@@ -1,3 +1,9 @@
+&#91;&nbsp; [Byte counted strings](/martindubenet/contents/wiki/LOREM-IPSUM-•-Byte-counted-strings)  &nbsp;&#93;&#91;&nbsp; _WYSIWYG generated HTML_  &nbsp;&#93;
+
+&nbsp;
+
+# WYSIWYG generated HTML
+
 Dear web site developers,
 
 This **temporary text is part of the _WYSIWYG editor_** and was `copy/pasted` here to get text for testing the content layout of your site before _content editors_ have access to your CMS.
