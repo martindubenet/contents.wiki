@@ -35,6 +35,23 @@
 
 * [Irfan View](https://www.irfanview.com/) : Allow batch converting of Google's `.webp` picture files.
 
+
+&nbsp;
+
+## CMS
+
+« _**C**ontent **M**anagement **S**ystem_ » refers to a hosted database solution to dynamically populate editable website contents without requiring code editing.
+
+### 11ty Rocks + Netlify
+Kevin Powell propose in his YouTube tutorial « [_Host your site for free, with version control, staging, and more using Netlify_](https://www.youtube.com/watch?v=i9qCmQ2EeUA) » using [**11ty Rocks**](https://11ty.rocks) to display either **Markdown** (`.mkd`) or other templating languages written contents
+
+### Vue vanilla website
+
+YouTube Tutorials:
+* « [_Vuetify introduction_](https://www.youtube.com/watch?v=2uZYKcKHgU0&list=PL4cUxeGkcC9g0MQZfHwKcuB0Yswgb3gA5) »
+* « [_Vue 3 for Beginners_](https://www.youtube.com/watch?v=YrxBCBibVo0&list=PL4cUxeGkcC9hYYGbV60Vq3IXYNfDk8At1) »
+
+
 &nbsp;
 
 ## Screencast
