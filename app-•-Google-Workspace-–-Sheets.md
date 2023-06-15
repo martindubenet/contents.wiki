@@ -11,7 +11,7 @@
 
 * **`=SUM(C3:G3)`** : Addition des cellules à partir de la colonne `C` à la colonne `G` de la ligne `3`.
 * **`=(D2+F2+G2)`** : Addition des cellules individuellement.
-* **`=(C2*26)/12`** : Pour obtenir un salaire mensuel à partir d'une **paie bi-hebdomadaire** (_aux 2 semaines_). Je multiplie donc la paie par la moitié du nombre de semaines que contient une année (`26`) puis je divise le tout par le nombre de mois (`12`).
+* **`=(C2*26)/12`** : Pour obtenir un salaire mensuel à partir d'une **paie bi-hebdomadaire** (_aux 2 semaines_). Je multiplie donc le montant de la paie par la moitié du nombre de semaines que contient une année (`26`) puis je divise le tout par le nombre de mois (`12`).
 
 ### [Insérer automatiquement la date du jour](https://www.pcastuces.com/pratique/astuces/5165.htm#:~:text=Pour%20définir%20quand%20la%20date,après%20une%20modification%20du%20document.)
 
