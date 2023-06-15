@@ -1,5 +1,10 @@
 # FR — Feuille de calcul
 
+## Menu
+
+1. <kbd>Afficher</kbd> > <kbd>Figer</kbd> > <kbd>Jusqu'à la Xe ligne</kbd>.
+1. <kbd>Format</kbd> > <kbd>Fusionner les cellules</kbd> > <kbd>Tout fusionner</kbd>.
+
 ## Trucs et Astuces
 
 ### [Insérer automatiquement la date du jour](https://www.pcastuces.com/pratique/astuces/5165.htm#:~:text=Pour%20définir%20quand%20la%20date,après%20une%20modification%20du%20document.)
