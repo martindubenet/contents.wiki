@@ -7,11 +7,12 @@
 
 ## Trucs et Astuces
 
-### Fonctions de calcul
+### Exemples de calcul
 
-* **`=SUM(C3:G3)`** : Addition des cellules à partir de la colonne `C` à la colonne `G` de la ligne `3`.
+* **`=SUM(C3:G3)`** : Addition l’ensemble des cellules à partir de la colonne `C` à la colonne `G` de la ligne `3`.
+* **`=SUM(Sheet1!B2, Sheet2!C3:G3)`** : Additionner la cellule `B2` de la feuille (_onglet du bas_) nommée `Sheet1` et l’ensemble des cellules à partir `C3` à `G3` de la feuille nommée `Sheet2`.
 * **`=(D2+F2+G2)`** : Addition des cellules individuellement.
-* **`=(C2*26)/12`** : Pour obtenir un salaire mensuel à partir d'une **paie bi-hebdomadaire** (_aux 2 semaines_). Je multiplie donc le montant de la paie par la moitié du nombre de semaine que contient une année (`26`) puis je divise le tout par le nombre de mois (`12`).
+* **`=(C2*26)/12`** : Pour obtenir un salaire mensuel à partir d’une **paie bi-hebdomadaire** (_aux 2 semaines_). Je multiplie donc le montant de la paie par la moitié du nombre de semaine que contient une année (`26`) puis je divise le tout par le nombre de mois (`12`).
 
 ### [Insérer automatiquement la date du jour](https://www.pcastuces.com/pratique/astuces/5165.htm#:~:text=Pour%20définir%20quand%20la%20date,après%20une%20modification%20du%20document.)
 
