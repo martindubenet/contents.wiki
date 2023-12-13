@@ -42,8 +42,8 @@
 
 « _**C**ontent **M**anagement **S**ystem_ » refers to a hosted database solution to dynamically populate editable website contents without requiring code editing.
 
-### 11ty Rocks + Netlify
-Kevin Powell propose in his YouTube tutorial « [_Host your site for free, with version control, staging, and more using Netlify_](https://www.youtube.com/watch?v=i9qCmQ2EeUA) » using [**11ty Rocks**](https://11ty.rocks) to display either **Markdown** (`.mkd`) or other templating languages written contents
+### 11ty + Netlify
+Kevin Powell propose in his YouTube tutorial « [_Host your site for free, with version control, staging, and more using Netlify_](https://www.youtube.com/watch?v=i9qCmQ2EeUA) » using [**11ty**](/martindubenet/wed-dev-design/wiki/solution-•-Eleventy-(11ty)-static-site-generator) to display either **Markdown** (`.mkd`) or other templating languages written contents. See [**11ty Rocks**](https://11ty.rocks) for more possibilities like this.
 
 ### Vue vanilla website
 
