@@ -1,5 +1,5 @@
 # ![wiki tab](https://i.imgur.com/kZQieDi.png) _Content Edition_
-> ![autoportrait](https://i.imgur.com/L2Ee6L6.png)<br>
+> ![autoportrait](http://martindube.net/autoportrait__95x150.png)<br>
 > _Welcome to my shared personnal notes. Navigate the **sidebar menu** to find all my precious documents. Search for keywords._
 
 &nbsp;
