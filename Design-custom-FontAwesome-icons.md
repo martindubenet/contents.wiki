@@ -26,3 +26,9 @@ All vector icons are designed in an artboard size of **612 X 612 pixels**
 1. In Photoshop, select the TEXT tool (<kbd>T</kbd>) and click in the artwork to create a TEXT layer,
 1. Paste the **Glyph code** from your clipboard (<kbd>⌘Command</kbd>+<kbd>V</kbd>) on the TEXT layer,
 1. You should now see the icon.
+
+
+
+&nbsp;
+
+&nbsp;
