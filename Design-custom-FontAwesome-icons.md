@@ -14,7 +14,10 @@ All vector icons are designed in an artboard size of **612 X 612 pixels**
 
 > _The stroke weight values are relative to a 612x612 artboard._
 
-### Adobe Photoshop
+
+&nbsp;
+
+## Using FontAwesome icons in Adobe Photoshop
 
 1. Download and install [FontAwesome for Desktop](https://fontawesome.com/download),
 1. From the downloaded folder, find the `.otf` files to install in your Font Manager app (_Font Book_ on macOS),
