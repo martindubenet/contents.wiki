@@ -42,14 +42,23 @@
 
 « _**C**ontent **M**anagement **S**ystem_ » refers to a hosted database solution to dynamically populate editable website contents without requiring code editing.
 
-### 11ty + Netlify
+### Netlify Github integration solution
+
+[Netlify Github App](https://github.com/apps/netlify) platform connects your repositories to an all-in-one workflow for global CDN deployment, continuous integration, and automatic (and free) HTTPS. Each time you commit changes, Netlify builds your site, prerenders markup, and optimizes assets on dedicated build infrastructure.
+
+From there it gets quite simple for a (front-end) developer without knowledge of server deployment (and build on a remote production server) to manage the front-end stack that he is more confortable with.
+
+This platform deploys with a dynamic URL on [Netlify’s domain](https://docs.netlify.com/domains-https/netlify-dns/domain-registration/). The last step will be for you to either [register a new domain name](https://docs.netlify.com/domains-https/netlify-dns/domain-registration/) with Netlify or [delegate your own existing domain’s DNS](https://docs.netlify.com/domains-https/netlify-dns/delegate-to-netlify/) to Netlify.
+
+
+#### 11ty on Netlify
 Kevin Powell propose in his YouTube tutorial « [_Host your site for free, with version control, staging, and more using Netlify_](https://www.youtube.com/watch?v=i9qCmQ2EeUA) » using [**11ty**](/martindubenet/wed-dev-design/wiki/solution-•-Eleventy-(11ty)-static-site-generator) to display either **Markdown** (`.mkd`) or other templating languages written contents. See [**11ty Rocks**](https://11ty.rocks) for more possibilities like this.
 
-### Vue vanilla website
+#### Other front-end stack for Markdonw
 
-YouTube Tutorials:
-* « [_Vuetify introduction_](https://www.youtube.com/watch?v=2uZYKcKHgU0&list=PL4cUxeGkcC9g0MQZfHwKcuB0Yswgb3gA5) »
-* « [_Vue 3 for Beginners_](https://www.youtube.com/watch?v=YrxBCBibVo0&list=PL4cUxeGkcC9hYYGbV60Vq3IXYNfDk8At1) »
+1. [Gatsby.React on Netlify](/martindubenet/wed-dev-design/wiki/solution-%E2%80%A2-Gatsby.React-on-Netlify)
+1. [Vuepress on Netlify](https://vuepress.vuejs.org/guide/#how-it-works)
+
 
 
 &nbsp;
