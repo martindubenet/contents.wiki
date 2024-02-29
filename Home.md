@@ -54,11 +54,12 @@ This platform deploys with a dynamic URL on [Netlify’s domain](https://docs.ne
 #### 11ty on Netlify
 Kevin Powell propose in his YouTube tutorial « [_Host your site for free, with version control, staging, and more using Netlify_](https://www.youtube.com/watch?v=i9qCmQ2EeUA) » using [**11ty**](/martindubenet/wed-dev-design/wiki/solution-•-Eleventy-(11ty)-static-site-generator) to display either **Markdown** (`.mkd`) or other templating languages written contents. See [**11ty Rocks**](https://11ty.rocks) for more possibilities like this.
 
-#### Other front-end stack for Markdonw
+#### Markdown content management systems (CMS)
 
 1. [Gatsby.React on Netlify](/martindubenet/wed-dev-design/wiki/solution-%E2%80%A2-Gatsby.React-on-Netlify)
 1. [Vuepress on Netlify](https://vuepress.vuejs.org/guide/#how-it-works)
 
+Since many small companies rely on **_Wordpress_** for their website without ever editing it themselves, why bother with giving them a WYSIWYG based solution? _Wordpress_ sites are great when well done but as a developer I am quite faster at integrating contents in a _Markdown_ document. **No need for a database** if those _Markdown_ text files (`.md`)  history is manage in a git repository. This prevents database hacks and you get a faster loading website.
 
 
 &nbsp;
