@@ -52,7 +52,7 @@ This platform deploys with a dynamic URL on [Netlify’s domain](https://docs.ne
 
 
 #### 11ty on Netlify
-Kevin Powell propose in his YouTube tutorial « [_Host your site for free, with version control, staging, and more using Netlify_](https://www.youtube.com/watch?v=i9qCmQ2EeUA) » using [**11ty**](/martindubenet/wed-dev-design/wiki/solution-•-Eleventy-(11ty)-static-site-generator) to display either **Markdown** (`.mkd`) or other templating languages written contents. See [**11ty Rocks**](https://11ty.rocks) for more possibilities like this.
+Kevin Powell propose in his YouTube tutorial « [_Host your site for free, with version control, staging, and more using Netlify_](https://www.youtube.com/watch?v=i9qCmQ2EeUA) » using [**11ty**](/martindubenet/wed-dev-design/wiki/solution-•-Eleventy-(11ty)-static-site-generator) to display either **Markdown** or other templating languages written contents. See [**11ty Rocks**](https://11ty.rocks) for more possibilities like this.
 
 #### Markdown content management systems (CMS)
 
