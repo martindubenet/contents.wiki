@@ -60,6 +60,7 @@ tbody/tr4/td1 | tbody/tr4/td2
 
 # Useful links
 
+* [Embed **YouTube** videos in Markdown File](https://gist.github.com/bitsurgeon/acd769ae3236c48a433e0acb11784c2e)
 * [Mastering Github Markdown](https://guides.github.com/features/mastering-markdown/) : A guide specifically for Github's syntaxe.
 * [Markdown Syntax](https://daringfireball.net/projects/markdown/syntax) : John Gruber's document is a major reference.
 * [Awesome Markdown](https://github.com/mundimark/awesome-markdown) : A collection of awesome markdown goodies (libraries, services, editors, tools, cheatsheets, etc.) by Adam Pritchard.
