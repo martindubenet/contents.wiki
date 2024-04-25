@@ -4,7 +4,7 @@
 
 &nbsp;
 
-## Common terms used in Canada
+## Common conflicting localized terms
 
 | en_US | en_CA | fr_CA | fr_FR |
 | --- | --- | --- | --- |
