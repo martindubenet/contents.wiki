@@ -1,4 +1,6 @@
-Common terms used
+&#91;&nbsp; [Localize text language strings](/martindubenet/wed-dev-design/wiki/code-•-Localize-text-language-strings-for-a11y-internationalization)  &nbsp;&#93;&#91;&nbsp; _Common UI strings_  &nbsp;&#93;&#91;&nbsp; [Script languages syntaxes](/martindubenet/wed-dev-design/wiki/mvc-•-Compare-script-languages-syntaxes)  &nbsp;&#93;
+
+## Common terms used in Canada
 
 | en_US | en_CA | fr_CA | fr_FR |
 | --- | --- | --- | --- |
