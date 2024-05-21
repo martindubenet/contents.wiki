@@ -5,7 +5,7 @@
 
 # Byte counted strings
 
-Strings of lorem ipsum text with character (bytes) count. This should be useful for *graphic designer* and *content editors*. _Also available [as PHP variables here](/martindubenet/PHP/wiki/Encoded-lorem-ipsum-strings-for-placeholder)._
+Strings of lorem ipsum text with character (bytes) count. This should be useful for *graphic designer* and *content editors*. This content is also available [as `PHP` variables here](/martindubenet/PHP/wiki/Encoded-lorem-ipsum-strings-for-placeholder). Or, if you need bulk lorem ipsum [paragraphs via _LoremIpsum.io_](https://loremipsum.io/fr/)._
 
 ![Lorem ipsum icon](https://i.imgur.com/mVDxgP7.png)
 
