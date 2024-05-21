@@ -1,4 +1,4 @@
-&#91;&nbsp; _Byte counted strings_  &nbsp;&#93;&#91;&nbsp; [WYSIWYG generated HTML](/martindubenet/PHP/wiki/Encoded-lorem-ipsum-strings-for-placeholder)  &nbsp;&#93;
+&#91;&nbsp; _Byte counted strings_  &nbsp;&#93;&#91;&nbsp; [WYSIWYG generated HTML](/martindubenet/contents/wiki/LOREM-IPSUM-•-WYSIWYG-generated-HTML)  &nbsp;&#93;
 
 &nbsp;
 
