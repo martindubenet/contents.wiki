@@ -7,7 +7,8 @@
 
 Strings of lorem ipsum text with character (bytes) count. This should be useful for *graphic designer* and *content editors*. This content is also available [as `PHP` variables here](/martindubenet/PHP/wiki/Encoded-lorem-ipsum-strings-for-placeholder). Or, if you need bulk lorem ipsum [paragraphs via _LoremIpsum.io_](https://loremipsum.io/fr/)._
 
-* _Online character counter:_ https://wordcounter.net/character-count
+> * _Online character counter:_ https://wordcounter.net/character-count
+> * Cropping text character is `&hellip;`. Within double quotes: <kbd title="Mathematical double quotes for coding">"…"</kbd>, <kbd title="English double quotes punctuation">“…”</kbd> or <kbd title="French and Spanish double quotes punctuation">« … »</kbd>.
 
 ![Lorem ipsum icon](https://i.imgur.com/mVDxgP7.png)
 
