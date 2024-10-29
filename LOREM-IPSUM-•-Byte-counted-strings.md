@@ -34,13 +34,15 @@ Strings of lorem ipsum text with character (bytes) count. This should be useful 
 
 029 bytes lôrem vingt et neuf
 
-030 bytes lôrem ïpsum dolor ça
+030 bytes lôrem ïpsum à trente
 
-034 bytes lôrem ïpsum du caractère
+032 bytes lôrem ïpsum trent-deux
 
-035 bytes lôrem no Àhdy Gaga is out
+034 bytes lôrem ïpsum trente-katre
 
-036 bytes lôrem ïpsum des caractères
+035 bytes lôrem ïpsum à trente-cinq
+
+036 bytes lôrem ïpsum que trente-six
 
 038 bytes lôrem Madonna is old as mamy
 
