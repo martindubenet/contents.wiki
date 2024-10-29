@@ -43,7 +43,7 @@ Strings of lorem ipsum text with character (bytes) count. This should be useful 
 
 038 bytes lôrem Madonna is old as mamy
 
-040 bytes lôrem ïpsum dolor Çaga posuère
+040 bytes lôrem ïpsum dolor que quarante
 
 044 bytes lôrem ïpsum dolor Çaga pour quatre
 
