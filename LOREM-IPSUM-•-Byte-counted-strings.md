@@ -48,7 +48,9 @@ Strings of lorem ipsum text with character (bytes) count. This should be useful 
 
 040 bytes lôrem ïpsum dolor que quarante
 
-044 bytes lôrem ïpsum dolor Çaga pour quatre
+044 bytes lôrem ïpsum dlor à karante quatres
+
+046 bytes lôrem ïpsum dolor de la quarante-six
 
 050 bytes lôrem ïpsum dolor encore cinquante bytes
 
