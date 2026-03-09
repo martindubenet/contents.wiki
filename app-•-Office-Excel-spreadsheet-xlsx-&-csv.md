@@ -1,5 +1,11 @@
 # Excel tips and tricks
 
+## Freeze lines
+* From the Excel ribbon menu navigate to :
+   > ➥[ **View** ]➥[ **Window (group) ➥ Freeze Panes** ]➥
+   > 1. [ **Freeze panes** ] _base on selection_
+   > 1. [ **Freeze Top Row** ]
+   > 1. [ **Freeze First Column** ]
 
 ## Transfer from `*.csv` to `*.xlsx` file
 1. Get the «`Original.csv`» file on your station.
