@@ -13,3 +13,10 @@
 1. From the Excel ribbon menu navigate to :
    > ➥[ **Data** ]➥[ **Get Data** ]➥[ **From file** ]➥[ **From Text-CSV** ].
 1. Save.
+
+## Functions
+
+1. **Addition** `+` plus
+   > `=SUM(A1:A3)`
+1. **Subtraction** `-` minus
+   > `=A1-A2-A3` / `=A1-(A2+A3)` or `=A1-SUM(A2:A10)`
