@@ -17,8 +17,8 @@
 ## Functions
 
 1. **Addition** `+` plus
-   > `=SUM(B1:B3)` for specific cells of a column.<br/>
-   > Or `=SUM(B1:B)` to addition all column's cells starting from the 3rd row (B3).
+   > `=SUM(B3:B6)` for specific cells of a column.<br/>
+   > Or `=SUM(B3:B)` to addition all column's cells starting from the 3rd row (B3).
 1. **Subtraction** `-` minus
    > `=B1-B2-B3`<br/>
    > We can also use `SUM` within substrations like `=B1-(B2+B3)` or `=B1-SUM(B2:B10)`.
