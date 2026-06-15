@@ -16,20 +16,24 @@ Also the new [_Material Symbols_](https://fonts.google.com/knowledge/glossary/ma
 
 &nbsp;
 
-# Great web fonts for
+# My Fonts
+
+## Great web fonts for
 
 &nbsp;
 
-## Accessibility   [⌝](https://fonts.google.com/share?selection.family=Atkinson%20Hyperlegible%7CLexend:wght@100;200;400;700)
+### Accessibility   [⌝](https://fonts.google.com/share?selection.family=Atkinson%20Hyperlegible%7CLexend:wght@100;200;400;700)
 > [Atkinson Hyperlegible](https://fonts.google.com/specimen/Atkinson+Hyperlegible) —
 > [Lexend](https://fonts.google.com/specimen/Lexend)
 
-
-&nbsp;
-
-## Material Design
+### Material Design
 > [Roboto](https://fonts.google.com/specimen/Roboto)
 
+### Google Fonts ready for Figma
+
+Ready-made Google Font type pairing palettes available to use instantly, for free, in Figma:
+
+> https://www.figma.com/google-fonts/
 
 &nbsp;
 
