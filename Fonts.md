@@ -47,6 +47,7 @@ Also the new [_Material Symbols_](https://fonts.google.com/knowledge/glossary/ma
 
 ### Serif classics
 > "Courrier New" —
+> [Google Sans Code](https://fonts.google.com/specimen/Google+Sans+Code?)
 > [EB Garamond](https://fonts.google.com/specimen/EB+Garamond) —
 > [Libre Baskerville](https://fonts.google.com/specimen/Libre+Baskerville) —
 > [Patua One](https://fonts.google.com/specimen/Patua+One) —
@@ -104,6 +105,7 @@ Also the new [_Material Symbols_](https://fonts.google.com/knowledge/glossary/ma
 
 ### Vintage typewriter
 > Courrier New (_css =_ `"Courrier New"`) —
+> [Google Sans Code](https://fonts.google.com/specimen/Google+Sans+Code?)
 > [Cutive Mono](https://fonts.google.com/specimen/Cutive+Mono)
 
 ### Event related
