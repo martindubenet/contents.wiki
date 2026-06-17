@@ -33,7 +33,19 @@ Also the new [_Material Symbols_](https://fonts.google.com/knowledge/glossary/ma
 
 Ready-made Google Font type pairing palettes available to use instantly, for free, in Figma:
 
-> https://www.figma.com/google-fonts/
+> https://www.figma.com/google-fonts/ :
+> 1. [Josefin Sans](https://fonts.google.com/specimen/Josefin+Sans) — _Heavy, medium width, sans-serif, elegant, geometric, vintage typeface meant to be used at larger sizes._
+> 1. [Lora](https://fonts.google.com/specimen/Lora) — _**Serif**, well balanced, roots in calligraphy._
+> 1. [Lato](https://fonts.google.com/specimen/Lato) — _Medium width, sans-serif, supports 100+ Latin-based languages._
+> 1. [Montserrat](https://fonts.google.com/specimen/Montserrat) — _Heavy, large width, sans-serif._
+> 1. [Nunito](https://fonts.google.com/specimen/Nunito) — _Rounded, medium width, sans-serif._
+> 1. [Open Sans](https://fonts.google.com/specimen/Open+Sans) — _Heavy, medium width, sans-serif optimized for print, web, and mobile.
+> 1. [Raleway](https://fonts.google.com/specimen/Raleway) — _Elegant, medium width, san-serif_
+> 1. [Roboto](https://fonts.google.com/specimen/Roboto) — ⚠ Over-used! ⚠
+> 1. [Source Sans](https://fonts.google.com/specimen/Source+Sans) — _Adobes first open source typeface._
+> 1. [Ubuntu](https://fonts.google.com/specimen/Ubuntu) _Heavy, large width, sans-serif._
+
+
 
 &nbsp;
 
