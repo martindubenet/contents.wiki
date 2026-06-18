@@ -1,8 +1,6 @@
-# Nomenclatures
+# Lexicon
 
-_**Goole Fonts**_ knowledge sharing: « [`—` _em dash unit_](https://fonts.google.com/knowledge/glossary/em) », « [dash VS hephem](https://fonts.google.com/knowledge/introducing_type/exploring_punctuation#dashes) « [_Latin type anatomy_](https://fonts.google.com/knowledge/introducing_type/an_overview_of_latin_type_anatomy) », « [_Exploring typeface weights_](https://fonts.google.com/knowledge/choosing_type/exploring_typefaces_with_multiple_weights_or_grades) », « [_Punctuation_](https://fonts.google.com/knowledge/introducing_type/exploring_punctuation) », « [_Typographic classifications_](https://fonts.google.com/knowledge/introducing_type/making_sense_of_typographic_classifications) », « [_Diacritics_](https://fonts.google.com/knowledge/glossary/diacritic_accent_marks) », « [_Blurry halation_](https://fonts.google.com/knowledge/choosing_type/exploring_typefaces_with_multiple_weights_or_grades#using-weights-or-grades-for-readability) », « [_Variable fonts_](https://fonts.google.com/knowledge/using_variable_fonts_on_the_web) ».
-
-Also the new [_Material Symbols_](https://fonts.google.com/knowledge/glossary/material_symbols) that we can adjust with **variables** are available from « [fonts.google.com/icons](https://fonts.google.com/icons?icon.set=Material+Symbols) ».
+> **©** The following datagrid contents are extracted from _[Google Fonts Knowledge](https://fonts.google.com/knowledge)_.
 
 |Commun terms | Height ascenders VS descenders | Letter details
 |:---:|:---:|:---:|
@@ -12,6 +10,9 @@ Also the new [_Material Symbols_](https://fonts.google.com/knowledge/glossary/ma
 |:---:|:---:|:---:|
 | ![Diacritics](https://fonts.gstatic.com/s/img/knowledge/glossary/terms/diacritic_accent_marks/images/thumbnail_411126311.svg) | ![Apostrophes VS Hyphen VS Quotes](https://fonts.gstatic.com/s/img/knowledge/modules/introducing_type/lessons/exploring_punctuation/images/thumbnail_411126311.svg) | ![Material Symbols](https://fonts.gstatic.com/s/img/knowledge/glossary/terms/material_symbols/images/thumbnail_462178341.svg)
 
+> More _**Goole Fonts**_ knowledges are available on their website: « [`—` _em dash unit_](https://fonts.google.com/knowledge/glossary/em) », « [dash VS hephem](https://fonts.google.com/knowledge/introducing_type/exploring_punctuation#dashes) « [_Latin type anatomy_](https://fonts.google.com/knowledge/introducing_type/an_overview_of_latin_type_anatomy) », « [_Exploring typeface weights_](https://fonts.google.com/knowledge/choosing_type/exploring_typefaces_with_multiple_weights_or_grades) », « [_Punctuation_](https://fonts.google.com/knowledge/introducing_type/exploring_punctuation) », « [_Typographic classifications_](https://fonts.google.com/knowledge/introducing_type/making_sense_of_typographic_classifications) », « [_Diacritics_](https://fonts.google.com/knowledge/glossary/diacritic_accent_marks) », « [_Blurry halation_](https://fonts.google.com/knowledge/choosing_type/exploring_typefaces_with_multiple_weights_or_grades#using-weights-or-grades-for-readability) », « [_Variable fonts_](https://fonts.google.com/knowledge/using_variable_fonts_on_the_web) ».
+>
+> Also the new [_Material Symbols_](https://fonts.google.com/knowledge/glossary/material_symbols) that we can adjust with **variables** are available from « [fonts.google.com/icons](https://fonts.google.com/icons?icon.set=Material+Symbols) ».
 
 ## CSS properties for fonts
 
