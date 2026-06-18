@@ -91,9 +91,7 @@ While the `em` size value is based on the last `font-size` value inherited from 
 | [Ubuntu](https://fonts.google.com/specimen/Ubuntu) | ? | ? | ? | ✅ | Heavy, large width, sans-serif.
 | Verdana* | 5 | 1 | 5 || Created especially for Spreadsheet column/row readability
 
-#### Google Fonts ready for Figma
-
-Ready-made Google Font type pairing palettes available to use instantly, for free, in Figma: https://www.figma.com/google-fonts/
+> Ready-made Google Fonts type pairing palettes available to use instantly, for free, in Figma: https://www.figma.com/google-fonts/
 
 
 #### Readability
