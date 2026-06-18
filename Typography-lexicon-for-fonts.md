@@ -14,6 +14,8 @@
 >
 > Also the new [_Material Symbols_](https://fonts.google.com/knowledge/glossary/material_symbols) that we can adjust with **variables** are available from « [fonts.google.com/icons](https://fonts.google.com/icons?icon.set=Material+Symbols) ».
 
+&nbsp;
+
 ## CSS properties for fonts
 
 ![4x Technical typography spacing references](https://i.ibb.co/vCJbXWD2/Typography-spacing-lexicon.png)
@@ -35,11 +37,10 @@ This is a relative length unit that dynamically adapts to the font size. A value
 While the `em` size value is based on the last `font-size` value inherited from its parent, the [**`rem`** (_**R**elative em_)](https://www.sitepoint.com/understanding-and-using-rem-units-in-css/) value is relative to the base font size value assigned to the root `<body>` tag of an HTML document. The latter offers the advantage of not being affected by the laborious cascade of complex stylesheets, thus providing better adherence to original approved mockups.
 
 
-> ### Other References
-> « _[Typography crash course | graphic design tutorial](https://www.youtube.com/watch?v=XD1y4Lf8DwE)_ » by @Daria<br/>
-> [![Thumbnail](https://img.youtube.com/vi/XD1y4Lf8DwE/0.jpg)](https://www.youtube.com/watch?v=XD1y4Lf8DwE)
->
-> Also _**Microsoft**_ offers a complete [Typography documentation](https://learn.microsoft.com/en-us/typography/).
+## Other References
+1. _**Microsoft**_ offers a complete [Typography documentation](https://learn.microsoft.com/en-us/typography/).
+1. « _[Typography crash course | graphic design tutorial](https://www.youtube.com/watch?v=XD1y4Lf8DwE)_ » by @Daria
+   > [![Thumbnail](https://img.youtube.com/vi/XD1y4Lf8DwE/0.jpg)](https://www.youtube.com/watch?v=XD1y4Lf8DwE)
 
 
 
