@@ -1,3 +1,5 @@
+# Fonts typography
+
 _**Goole Fonts**_ knowledge sharing: « [`—` _em dash unit_](https://fonts.google.com/knowledge/glossary/em) », « [dash VS hephem](https://fonts.google.com/knowledge/introducing_type/exploring_punctuation#dashes) « [_Latin type anatomy_](https://fonts.google.com/knowledge/introducing_type/an_overview_of_latin_type_anatomy) », « [_Exploring typeface weights_](https://fonts.google.com/knowledge/choosing_type/exploring_typefaces_with_multiple_weights_or_grades) », « [_Punctuation_](https://fonts.google.com/knowledge/introducing_type/exploring_punctuation) », « [_Typographic classifications_](https://fonts.google.com/knowledge/introducing_type/making_sense_of_typographic_classifications) », « [_Diacritics_](https://fonts.google.com/knowledge/glossary/diacritic_accent_marks) », « [_Blurry halation_](https://fonts.google.com/knowledge/choosing_type/exploring_typefaces_with_multiple_weights_or_grades#using-weights-or-grades-for-readability) », « [_Variable fonts_](https://fonts.google.com/knowledge/using_variable_fonts_on_the_web) ».
 
 Also the new [_Material Symbols_](https://fonts.google.com/knowledge/glossary/material_symbols) that we can adjust with **variables** are available from « [fonts.google.com/icons](https://fonts.google.com/icons?icon.set=Material+Symbols) ».
@@ -11,6 +13,23 @@ Also the new [_Material Symbols_](https://fonts.google.com/knowledge/glossary/ma
 | ![Diacritics](https://fonts.gstatic.com/s/img/knowledge/glossary/terms/diacritic_accent_marks/images/thumbnail_411126311.svg) | ![Apostrophes VS Hyphen VS Quotes](https://fonts.gstatic.com/s/img/knowledge/modules/introducing_type/lessons/exploring_punctuation/images/thumbnail_411126311.svg) | ![Material Symbols](https://fonts.gstatic.com/s/img/knowledge/glossary/terms/material_symbols/images/thumbnail_462178341.svg)
 
 > Also _**Microsoft**_ offers a complete [Typography documentation](https://learn.microsoft.com/en-us/typography/).
+
+## CSS lexicon
+
+![4x Technical typography spacing references](https://i.ibb.co/vCJbXWD2/Typography-spacing-lexicon.png)
+
+| Reference | CSS property | English printing terms | French printing terms
+| :---: | :--- | :--- | :---
+| **A**| `line-height` | Leading | Interligne
+| **B**| `font-size` | Font size | Corps du charactères
+| **C**| `vertical-align` | Baseline shift | Ligne de base
+| **D**| `letter-spacing` | Tracking<br/>Kerning | Crénage
+|| `margin-bottom` | Buttom gutter | Justification de paragraphe
+|| `text-align: left/right`<br>`flex-direction: flex-start/flex-end`<br>`justify-content: flex-start/flex-end` | Left or Right justified. | Justifié à gauche ou à droite.
+
+[![Thumbnail](https://img.youtube.com/vi/XD1y4Lf8DwE/0.jpg)](https://www.youtube.com/watch?v=XD1y4Lf8DwE)
+
+
 
 
 
