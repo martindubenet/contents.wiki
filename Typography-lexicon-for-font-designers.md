@@ -1,3 +1,5 @@
+&#91;&nbsp; _Designing fonts_  &nbsp;&#93;&#91;&nbsp; [[Coding fontsl](/martindubenet/wed-dev-design/wiki/css-•-Typography-and-fonts)  &nbsp;&#93;
+
 # Lexicon
 
 > **©** The following datagrid contents are extracted from _[Google Fonts Knowledge](https://fonts.google.com/knowledge)_.
