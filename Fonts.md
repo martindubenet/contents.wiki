@@ -12,7 +12,6 @@ Also the new [_Material Symbols_](https://fonts.google.com/knowledge/glossary/ma
 |:---:|:---:|:---:|
 | ![Diacritics](https://fonts.gstatic.com/s/img/knowledge/glossary/terms/diacritic_accent_marks/images/thumbnail_411126311.svg) | ![Apostrophes VS Hyphen VS Quotes](https://fonts.gstatic.com/s/img/knowledge/modules/introducing_type/lessons/exploring_punctuation/images/thumbnail_411126311.svg) | ![Material Symbols](https://fonts.gstatic.com/s/img/knowledge/glossary/terms/material_symbols/images/thumbnail_462178341.svg)
 
-> Also _**Microsoft**_ offers a complete [Typography documentation](https://learn.microsoft.com/en-us/typography/).
 
 ## CSS lexicon
 
@@ -27,8 +26,19 @@ Also the new [_Material Symbols_](https://fonts.google.com/knowledge/glossary/ma
 || `margin-bottom` | Buttom gutter | Justification de paragraphe
 || `text-align: left/right`<br>`flex-direction: flex-start/flex-end`<br>`justify-content: flex-start/flex-end` | Left or Right justified. | Justifié à gauche ou à droite.
 
-[![Thumbnail](https://img.youtube.com/vi/XD1y4Lf8DwE/0.jpg)](https://www.youtube.com/watch?v=XD1y4Lf8DwE)
+### What is **em** !?
+The value of `em` is relative to the width of the uppercase **M** character.
 
+![1em typography reference](https://i.ibb.co/W4hQs6mD/1em-typography-reference.png)
+
+#### _rem_ VS _em_
+While the `em` size value is based on the latest defined `font-size` value inherited from his parent while the [**`rem`** (_**R**elative_ `em`)](https://www.sitepoint.com/understanding-and-using-rem-units-in-css/) is relative to the base font-size value assigned to the `<body>` of an HTML document.
+
+> ## Other References
+> « _[Typography crash course | graphic design tutorial](https://www.youtube.com/watch?v=XD1y4Lf8DwE)_ » by @Daria<br/>
+> [![Thumbnail](https://img.youtube.com/vi/XD1y4Lf8DwE/0.jpg)](https://www.youtube.com/watch?v=XD1y4Lf8DwE)
+>
+> Also _**Microsoft**_ offers a complete [Typography documentation](https://learn.microsoft.com/en-us/typography/).
 
 
 
