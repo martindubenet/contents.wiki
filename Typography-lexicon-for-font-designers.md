@@ -59,42 +59,58 @@ While the `em` size value is based on the last `font-size` value inherited from 
 > [Atkinson Hyperlegible](https://fonts.google.com/specimen/Atkinson+Hyperlegible) —
 > [Lexend](https://fonts.google.com/specimen/Lexend)
 
-### Material Design
-> [Roboto](https://fonts.google.com/specimen/Roboto)
+### Front-end
 
-### Google Fonts ready for Figma
+> * `*` _Universal native OS fonts, supported in ALL 3 major Operating Systems._
+> * _Ratings on a score from_ `0 > 5` _stars._ ☆☆☆☆☆
+> * _All listed fonts supports latin punctuations.<br>French test string:_ `ÀÇçà haÏïtmMon-—l’éÉcoledDeGgarçon {(0>1<9)&(0123456789)}`)
 
-Ready-made Google Font type pairing palettes available to use instantly, for free, in Figma:
+| Name/Link | Readybility | Letters | Spreadsheets | Figma | Comment
+| :--- | :---: | :---: | :---: | :---: | :---
+| Arial* | 5 | 4 | 5 || Common but always great. 
+| Consolas (OS Windows) | 5 | 3 | 5 || Perfect for digits and `<code>`. 
+| [Fraunces](https://fonts.google.com/specimen/Fraunces) | 4 | 5 | 2 || New-York style serif. Good heading `<h*>`.
+| [IBM Plex Sans](https://fonts.google.com/specimen/IBM+Plex+Sans) | 4 | 4 | 4 ||
+| [Inter](https://fonts.google.com/specimen/Inter) | 5 | 5 | 5 || Gemini: _The "Inter" font is one of the most popular and widely used fonts in Google Font's catalog._
+| [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) | 4 | 2 | 5 || Perfect for digits and `<code>`.
+| [Josefin Sans](https://fonts.google.com/specimen/Josefin+Sans) | ? | ? | ? | ✅ | Heavy, medium width, sans-serif, elegant, geometric, vintage typeface meant to be used at larger sizes.
+| [Lato](https://fonts.google.com/specimen/Lato) | ? | ? | ? | ✅ | Medium width, sans-serif, supports 100+ Latin-based languages.
+| [Lexend](https://fonts.google.com/specimen/Lexend) | 5 | 5 | 5 || Proven UX
+| [Lora](https://fonts.google.com/specimen/Lora) | ? | ? | ? | ✅ | **Serif**, well balanced, roots in calligraphy.
+| [Noto Sans](https://fonts.google.com/specimen/Noto+Sans) | 4 | 5 | 4 || Great reading. Good for body `<p>`.
+| [Outfit](https://fonts.google.com/specimen/Outfit) | 5 | 5 | 5 || Airy line-height. Rounded shapes. Elegant whit a `font-weight: 300` for body `<p>`.
+| [Montserrat](https://fonts.google.com/specimen/Montserrat) | ? | ? | ? | ✅ | Heavy, large width, sans-serif.
+| [Nunito](https://fonts.google.com/specimen/Nunito) | ? | ? | ? | ✅ | Rounded, medium width, sans-serif.
+| [Open Sans](https://fonts.google.com/specimen/Open+Sans) | ? | ? | ? | ✅ | Heavy, medium width, sans-serif optimized for print, web, and mobile.
+| [Plus Jakarta Sans](https://fonts.google.com/specimen/Plus+Jakarta+Sans) | 5 | 3 | 5 || Bulky line-height. Rouded shape.
+| [Raleway](https://fonts.google.com/specimen/Raleway) | ? | ? | ? | ✅ | Elegant, medium width, san-serif.
+| [Roboto](https://fonts.google.com/specimen/Roboto) | 5 | 5 | 4 | ✅ | _**⚠Burned!**_ Used everywhere since MATERIAL librairy exist.
+| [Space Mono](https://fonts.google.com/specimen/Space+Mono) | 5 | 4 | 5 || Airy rounded shapes. Great for digits and `<code>`.
+| [Source Sans](https://fonts.google.com/specimen/Source+Sans) | ? | ? | ? | ✅ | Adobes first open source typeface.
+| Trebuchet MS* | 4 | 5 | 3 || Common but always great.
+| [Ubuntu](https://fonts.google.com/specimen/Ubuntu) | ? | ? | ? | ✅ | Heavy, large width, sans-serif.
+| Verdana* | 5 | 1 | 5 || Created especially for Spreadsheet column/row readability
 
-> https://www.figma.com/google-fonts/ :
-> 1. [Josefin Sans](https://fonts.google.com/specimen/Josefin+Sans) — _Heavy, medium width, sans-serif, elegant, geometric, vintage typeface meant to be used at larger sizes._
-> 1. [Lora](https://fonts.google.com/specimen/Lora) — _**Serif**, well balanced, roots in calligraphy._
-> 1. [Lato](https://fonts.google.com/specimen/Lato) — _Medium width, sans-serif, supports 100+ Latin-based languages._
-> 1. [Montserrat](https://fonts.google.com/specimen/Montserrat) — _Heavy, large width, sans-serif._
-> 1. [Nunito](https://fonts.google.com/specimen/Nunito) — _Rounded, medium width, sans-serif._
-> 1. [Open Sans](https://fonts.google.com/specimen/Open+Sans) — _Heavy, medium width, sans-serif optimized for print, web, and mobile.
-> 1. [Raleway](https://fonts.google.com/specimen/Raleway) — _Elegant, medium width, san-serif_
-> 1. [Roboto](https://fonts.google.com/specimen/Roboto) — ⚠ Over-used! ⚠
-> 1. [Source Sans](https://fonts.google.com/specimen/Source+Sans) — _Adobes first open source typeface._
-> 1. [Ubuntu](https://fonts.google.com/specimen/Ubuntu) _Heavy, large width, sans-serif._
+#### Google Fonts ready for Figma
+
+Ready-made Google Font type pairing palettes available to use instantly, for free, in Figma: https://www.figma.com/google-fonts/
 
 
+#### Readability
 
-&nbsp;
+##### Width
 
-## Categories
-
-### Width
-#### Wide  [⌝](https://fonts.google.com/share?selection.family=Lexend%20Exa:wght@200;400;700%7CLexend%20Giga:wght@200;400;700%7CMontserrat:wght@200;400;700)
+###### Wide  [⌝](https://fonts.google.com/share?selection.family=Lexend%20Exa:wght@200;400;700%7CLexend%20Giga:wght@200;400;700%7CMontserrat:wght@200;400;700)
 > [Lexend Exa](https://fonts.google.com/specimen/Lexend+Exa) —
 > [Lexend Giga](https://fonts.google.com/specimen/Lexend+Giga) —
 > [Montserrat](https://fonts.google.com/specimen/Montserrat) —
 > Verdana
-#### Narrow
+
+###### Narrow
 > [Abel](https://fonts.google.com/specimen/Abel) —
 > [Antonio](https://fonts.google.com/specimen/Antonio)
 
-### Serif classics
+##### Serif classics
 > "Courrier New" —
 > [Google Sans Code](https://fonts.google.com/specimen/Google+Sans+Code?)
 > [EB Garamond](https://fonts.google.com/specimen/EB+Garamond) —
@@ -103,61 +119,59 @@ Ready-made Google Font type pairing palettes available to use instantly, for fre
 > Georgia —
 > "Times New Roman"
 
-### Sans-Serif classics
+##### Sans-Serif classics
 > Arial —
 > [Consolas](https://learn.microsoft.com/en-us/typography/font-list/consolas) (_Microsoft_ [$](https://www.myfonts.com/collections/consolas-font-microsoft-corporation)) —
 > Helvetica ( $) —
 > Verdana
 
 
+#### Style
 
-&nbsp;
-
-## Style
-
-### Cartoon dialogs (_Bandes dessinées_)   [⌝](https://fonts.google.com/share?selection.family=Bangers%7CBevan:ital@0;1%7CLuckiest%20Guy%7CMarhey)
+##### Cartoon dialogs (_Bandes dessinées_)   [⌝](https://fonts.google.com/share?selection.family=Bangers%7CBevan:ital@0;1%7CLuckiest%20Guy%7CMarhey)
 > [Bangers](https://fonts.google.com/specimen/Bangers) —
 > [Bevan](https://fonts.google.com/specimen/Bevan) —
 > [Luckiest Guy](https://fonts.google.com/specimen/Luckiest+Guy) —
 > [Marhey](https://fonts.google.com/specimen/Marhey)
 
-### Disco
+##### Disco
 > [Monoton](https://fonts.google.com/specimen/Monoton)
 
-### Human hand
+##### Human hand
 
-#### Handdrawn
+###### Handdrawn
 > [Rubik Dirt](https://fonts.google.com/specimen/Rubik+Dirt)
 #### Handwritten
 > [Amatic SC](https://fonts.google.com/specimen/Amatic+SC) —
 > [Meddon](https://fonts.google.com/specimen/Meddon)
 
-### Rustic military
+##### Rustic military
 > [Stardos Stencil](https://fonts.google.com/specimen/Stardos+Stencil)
 
-### Rounded Serif
+##### Rounded Serif
 > [Comfortaa](https://fonts.google.com/specimen/Comfortaa) —
 > [Corben](https://fonts.google.com/specimen/Corben) —
 > [Coustard](https://fonts.google.com/specimen/Coustard)
 
 
-### Technology
-#### Terminals     [⌝](https://fonts.google.com/share?selection.family=Bungee%7CCoda:wght@400;800%7CElectrolize%7CLexend:wght@100;200;400;700%7COswald:wght@200;400;700%7CQuantico:wght@400;700%7CRoboto:wght@100;300;400;700)
+##### Technology
+###### Terminals     [⌝](https://fonts.google.com/share?selection.family=Bungee%7CCoda:wght@400;800%7CElectrolize%7CLexend:wght@100;200;400;700%7COswald:wght@200;400;700%7CQuantico:wght@400;700%7CRoboto:wght@100;300;400;700)
 > [Bungee](https://fonts.google.com/specimen/Bungee) —
 > [Coda](https://fonts.google.com/specimen/Coda) —
 > [Electrolize](https://fonts.google.com/specimen/Electrolize) —
 > [Oswald](https://fonts.google.com/specimen/Oswald) —
 > [Quantico](https://fonts.google.com/specimen/Quantico)
-#### Computer pixels    &nbsp;[⌝](https://fonts.google.com/share?selection.family=Monofett%7CSilkscreen)
+
+###### Computer pixels    &nbsp;[⌝](https://fonts.google.com/share?selection.family=Monofett%7CSilkscreen)
 > [Monofett](https://fonts.google.com/specimen/Monofett) —
 > [Silkscreen](https://fonts.google.com/specimen/Silkscreen)
 
-### Vintage typewriter
+##### Vintage typewriter
 > Courrier New (_css =_ `"Courrier New"`) —
 > [Google Sans Code](https://fonts.google.com/specimen/Google+Sans+Code?)
 > [Cutive Mono](https://fonts.google.com/specimen/Cutive+Mono)
 
-### Event related
+##### Event related
 1. ~Spring flowers~ —
 1. Scary Halloween
    > [Creepster](https://fonts.google.com/specimen/Creepster)
