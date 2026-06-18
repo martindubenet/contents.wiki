@@ -31,7 +31,7 @@ Also the new [_Material Symbols_](https://fonts.google.com/knowledge/glossary/ma
 This is a relative length unit that dynamically adapts to the font size. A value in `em` is relative to the width of the capital letter `M` in the assigned font family.
 
 #### Differentiating `rem` from `em`
-While the `em` size value is based on the last `font-size` value inherited from its parent, the [**`rem`** (_**R**elative em_)](https://www.sitepoint.com/understanding-and-using-rem-units-in-css/) value is relative to the base font size value assigned to the root `<body>` tag of an HTML document. The latter offers the advantage of not being affected by the laborious cascade of complex stylesheets, thus providing better adherence to the initial design.
+While the `em` size value is based on the last `font-size` value inherited from its parent, the [**`rem`** (_**R**elative em_)](https://www.sitepoint.com/understanding-and-using-rem-units-in-css/) value is relative to the base font size value assigned to the root `<body>` tag of an HTML document. The latter offers the advantage of not being affected by the laborious cascade of complex stylesheets, thus providing better adherence to original approved mockups.
 
 
 > ### Other References
