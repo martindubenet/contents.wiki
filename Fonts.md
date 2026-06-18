@@ -26,15 +26,15 @@ Also the new [_Material Symbols_](https://fonts.google.com/knowledge/glossary/ma
 || `margin-bottom` | Buttom gutter | Justification de paragraphe
 || `text-align: left/right`<br>`flex-direction: flex-start/flex-end`<br>`justify-content: flex-start/flex-end` | Left or Right justified. | Justifié à gauche ou à droite.
 
-### What is **em** !?
-The value of `em` is relative to the width of the uppercase **M** character.
+### What is `em` !?
+![1em typography reference](https://i.ibb.co/W4hQs6mD/1em-typography-reference.png)<br/>
+This is a relative length unit that dynamically adapts to the font size. A value in `em` is relative to the width of the capital letter `M` in the assigned font family.
 
-![1em typography reference](https://i.ibb.co/W4hQs6mD/1em-typography-reference.png)
+#### Differentiating `rem` from `em`
+While the `em` size value is based on the last `font-size` value inherited from its parent, the [**`rem`** (_**R**elative em_)](https://www.sitepoint.com/understanding-and-using-rem-units-in-css/) value is relative to the base font size value assigned to the root `<body>` tag of an HTML document. The latter offers the advantage of not being affected by the laborious cascade of complex stylesheets, thus providing better adherence to the initial design.
 
-#### _rem_ VS _em_
-While the `em` size value is based on the latest defined `font-size` value inherited from his parent while the [**`rem`** (_**R**elative_ `em`)](https://www.sitepoint.com/understanding-and-using-rem-units-in-css/) is relative to the base font-size value assigned to the `<body>` of an HTML document.
 
-> ## Other References
+> ### Other References
 > « _[Typography crash course | graphic design tutorial](https://www.youtube.com/watch?v=XD1y4Lf8DwE)_ » by @Daria<br/>
 > [![Thumbnail](https://img.youtube.com/vi/XD1y4Lf8DwE/0.jpg)](https://www.youtube.com/watch?v=XD1y4Lf8DwE)
 >
