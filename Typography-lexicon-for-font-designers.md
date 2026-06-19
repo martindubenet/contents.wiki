@@ -86,7 +86,7 @@ While the `em` size value is based on the last `font-size` value inherited from 
 | [Raleway](https://fonts.google.com/specimen/Raleway) |🟥| ? | ? | ? |✅| Elegant, medium width.
 | [Roboto](https://fonts.google.com/specimen/Roboto) |🟥| 5 | 5 | 4 |✅| _**⚠Burned!**_ Used everywhere since MATERIAL librairy exist.
 | [Space Mono](https://fonts.google.com/specimen/Space+Mono) |🟥| 5 | 4 | 5 || Airy rounded shapes. Great for digits and `<code>`.
-| [Source Sans](https://fonts.adobe.com/fonts/source-sans) || ? | ? | ? |✅| Adobes first open source typeface.
+| [Source Sans](https://fonts.adobe.com/fonts/source-sans) |🟥| ? | ? | ? |✅| Adobes first open source typeface.
 | Trebuchet MS* |🟥| 4 | 5 | 3 || Common but always great.
 | [Ubuntu](https://fonts.google.com/specimen/Ubuntu) |🟥| ? | ? | ? |✅| Heavy, large width.
 | Verdana* |🟥| 5 | 1 | 5 || Created especially for Spreadsheet column/row readability
