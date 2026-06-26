@@ -65,7 +65,7 @@ While the `em` size value is based on the last `font-size` value inherited from 
 > * _Ratings on a score from_ `0 > 5` _stars._ ☆☆☆☆☆
 > * _All listed fonts supports latin punctuations.<br>French test string:_ `ÀÇçà haÏïtmMon-—l’éÉcoledDeGgarçon {(0>1<9)&(0123456789)}`)
 
-| Name/Link | Serif | Readybility | Letters | Datasheets | <span title="Quantity of available font-weight">Weights</span> | [Figma](https://www.figma.com/google-fonts/) | Comment
+| Name/Link | Serif | Readybility | Letters | Datasheets | <span title="Quantity of available font-weight">[Weights](https://fonts.google.com/knowledge/glossary/weight)</span> | <span title="Already embeded within Figma app">[Figma](https://www.figma.com/google-fonts/)</span> | Comment
 | :--- | :---:| :---: | :---: | :---: | :---: | :--- | :---
 | Arial* |🛑| 5 | 4 | 5 ||| Common but always great. 
 | Consolas (OS Windows) |🛑| 5 | 3 | 5 ||| Perfect for digits and `<code>`. 
