@@ -74,6 +74,7 @@ While the `em` size value is based on the last `font-size` value inherited from 
 | [Inter](https://fonts.google.com/specimen/Inter) |🛑| 5 | 5 | 5 || Gemini: _The «Inter» font is one of the most popular and widely used fonts in Google Font's catalog._
 | [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) |🛑| 4 | 2 | 5 || Perfect for digits and `<code>`.
 | [Josefin Sans](https://fonts.google.com/specimen/Josefin+Sans) |🛑| ? | ? | ? |✅| Heavy, medium width, elegant, geometric, vintage typeface meant to be used at larger sizes.
+| [Kantumruy Pro](https://fonts.google.com/specimen/Kantumruy+Pro)|🛑| 5 | 4 | 3 || Stylish, more spaced and lightend then _Open Sans_.
 | [Lato](https://fonts.google.com/specimen/Lato) |🛑| ? | ? | ? |✅| Medium width, supports 100+ Latin-based languages.
 | [Lexend](https://fonts.google.com/specimen/Lexend) |🛑| 5 | 5 | 5 || Proven UX
 | [Lora](https://fonts.google.com/specimen/Lora) |✅| ? | ? | ? |✅| Well balanced, roots in calligraphy.
