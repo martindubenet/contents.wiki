@@ -66,7 +66,7 @@ While the `em` size value is based on the last `font-size` value inherited from 
 > * _All listed fonts supports latin punctuations.<br>French test string:_ `ÀÇçà haÏïtmMon-—l’éÉcoledDeGgarçon {(0>1<9)&(0123456789)}`)
 
 | Name/Link | Serif | Readybility | Letters | Datasheets | <span title="Quantity of available font-weight">[Weights](https://fonts.google.com/knowledge/glossary/weight)</span> | <span title="Already embeded within Figma app">[Figma](https://www.figma.com/google-fonts/)</span> | Comment
-| :--- | :---:| :---: | :---: | :---: | :---: | :--- | :---
+| :--- | :---:| :---: | :---: | :---: | :---: | :---: | :---
 | Arial* |🛑| 5 | 4 | 5 ||| Common but always great. 
 | Consolas (OS Windows) |🛑| 5 | 3 | 5 ||| Perfect for digits and `<code>`. 
 | [Fraunces](https://fonts.google.com/specimen/Fraunces) |✅| 4 | 5 | 2 |x9|| New-York style. Good heading `<h*>`.
@@ -92,12 +92,10 @@ While the `em` size value is based on the last `font-size` value inherited from 
 | [Ubuntu](https://fonts.google.com/specimen/Ubuntu) |🛑| ? | ? | ? ||✅| Heavy, large width.
 | Verdana* |🛑| 5 | 1 | 5 ||| Created especially for Spreadsheet column/row readability
 
-> Ready-made Google Fonts type pairing palettes available to use instantly, for free, in Figma: https://www.figma.com/google-fonts/
-
 
 #### Readability
 
-##### Width
+##### Width related styles
 
 ###### Wide  [⌝](https://fonts.google.com/share?selection.family=Lexend%20Exa:wght@200;400;700%7CLexend%20Giga:wght@200;400;700%7CMontserrat:wght@200;400;700)
 > [Lexend Exa](https://fonts.google.com/specimen/Lexend+Exa) —
@@ -109,7 +107,7 @@ While the `em` size value is based on the last `font-size` value inherited from 
 > [Abel](https://fonts.google.com/specimen/Abel) —
 > [Antonio](https://fonts.google.com/specimen/Antonio)
 
-##### Serif classics
+##### Serif classic styles
 > "Courrier New" —
 > [Google Sans Code](https://fonts.google.com/specimen/Google+Sans+Code?)
 > [EB Garamond](https://fonts.google.com/specimen/EB+Garamond) —
@@ -118,7 +116,7 @@ While the `em` size value is based on the last `font-size` value inherited from 
 > Georgia —
 > "Times New Roman"
 
-##### Sans-Serif classics
+##### Sans-Serif classic styles
 > Arial —
 > [Consolas](https://learn.microsoft.com/en-us/typography/font-list/consolas) (_Microsoft_ [$](https://www.myfonts.com/collections/consolas-font-microsoft-corporation)) —
 > Helvetica ( $) —
@@ -138,7 +136,7 @@ While the `em` size value is based on the last `font-size` value inherited from 
 
 ##### Human hand
 
-###### Handdrawn
+###### Handdrawn (_manuscrit_)
 > [Rubik Dirt](https://fonts.google.com/specimen/Rubik+Dirt)
 #### Handwritten
 > [Amatic SC](https://fonts.google.com/specimen/Amatic+SC) —
