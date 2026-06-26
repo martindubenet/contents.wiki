@@ -70,22 +70,22 @@ While the `em` size value is based on the last `font-size` value inherited from 
 | Arial* |🛑| 5 | 4 | 5 ||| Common but always great. 
 | Consolas (OS Windows) |🛑| 5 | 3 | 5 ||| Perfect for digits and `<code>`. 
 | [Fraunces](https://fonts.google.com/specimen/Fraunces) |✅| 4 | 5 | 2 |x9|| New-York style. Good heading `<h*>`.
-| [IBM Plex Sans](https://fonts.google.com/specimen/IBM+Plex+Sans) |🛑| 4 | 4 | 4 |||
-| [Inter](https://fonts.google.com/specimen/Inter) |🛑| 5 | 5 | 5 ||| Gemini: _The «Inter» font is one of the most popular and widely used fonts in Google Font's catalog._
-| [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) |🛑| 4 | 2 | 5 ||| Perfect for digits and `<code>`.
-| [Josefin Sans](https://fonts.google.com/specimen/Josefin+Sans) |🛑| ? | ? | ? ||✅| Heavy, medium width, elegant, geometric, vintage typeface meant to be used at larger sizes.
+| [IBM Plex Sans](https://fonts.google.com/specimen/IBM+Plex+Sans) |🛑| 4 | 4 | 4 |x7||
+| [Inter](https://fonts.google.com/specimen/Inter) |🛑| 5 | 5 | 5 |x9|| Gemini: _The «Inter» font is one of the most popular and widely used fonts in Google Font's catalog._
+| [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) |🛑| 4 | 2 | 5 |x8|| Perfect for digits and `<code>`.
+| [Josefin Sans](https://fonts.google.com/specimen/Josefin+Sans) |🛑| ? | ? | ? |x7|✅| Heavy, medium width, elegant, geometric, vintage typeface meant to be used at larger sizes.
 | [Kantumruy Pro](https://fonts.google.com/specimen/Kantumruy+Pro)|🛑| 5 | 4 | 3 |x7|| Stylish, more spaced and lightend then _Open Sans_.
-| [Lato](https://fonts.google.com/specimen/Lato) |🛑| ? | ? | ? ||✅| Medium width, supports 100+ Latin-based languages.
+| [Lato](https://fonts.google.com/specimen/Lato) |🛑| ? | ? | ? |x5|✅| Medium width, supports 100+ Latin-based languages.
 | [Lexend](https://fonts.google.com/specimen/Lexend) |🛑| 5 | 5 | 5 |x9|| Proven UX
-| [Lora](https://fonts.google.com/specimen/Lora) |✅| ? | ? | ? ||✅| Well balanced, roots in calligraphy.
-| [Noto Sans](https://fonts.google.com/specimen/Noto+Sans) |🛑| 4 | 5 | 4 ||| Great reading. Good for body `<p>`.
-| [Outfit](https://fonts.google.com/specimen/Outfit) |🛑| 5 | 5 | 5 ||| Airy line-height. Rounded shapes. Elegant whit a `font-weight: 300` for body `<p>`.
-| [Montserrat](https://fonts.google.com/specimen/Montserrat) |🛑| ? | ? | ? ||✅| Heavy, large width.
-| [Nunito](https://fonts.google.com/specimen/Nunito) |🛑| ? | ? | ? ||✅| Rounded, medium width.
-| [Open Sans](https://fonts.google.com/specimen/Open+Sans) |🛑| ? | ? | ? ||✅| Heavy, medium width. Optimized for print, web, and mobile.
-| [Plus Jakarta Sans](https://fonts.google.com/specimen/Plus+Jakarta+Sans) |🛑| 5 | 3 | 5 ||| Bulky line-height. Rouded shape.
-| [Raleway](https://fonts.google.com/specimen/Raleway) |🛑| ? | ? | ? ||✅| Elegant, medium width.
-| [Roboto](https://fonts.google.com/specimen/Roboto) |🛑| 5 | 5 | 4 ||✅| _**⚠Burned!**_ Used everywhere since MATERIAL librairy exist.
+| [Lora](https://fonts.google.com/specimen/Lora) |✅| ? | ? | ? |x4|✅| Well balanced, roots in calligraphy.
+| [Noto Sans](https://fonts.google.com/specimen/Noto+Sans) |🛑| 4 | 5 | 4 |x9|| Great reading. Good for body `<p>`.
+| [Outfit](https://fonts.google.com/specimen/Outfit) |🛑| 5 | 5 | 5 |x9|| Airy line-height. Rounded shapes. Elegant whit a `font-weight: 300` for body `<p>`.
+| [Montserrat](https://fonts.google.com/specimen/Montserrat) |🛑| ? | ? | ? |x9|✅| Heavy, large width.
+| [Nunito](https://fonts.google.com/specimen/Nunito) |🛑| ? | ? | ? |x8|✅| Rounded, medium width.
+| [Open Sans](https://fonts.google.com/specimen/Open+Sans) |🛑| ? | ? | ? |x6|✅| Heavy, medium width. Optimized for print, web, and mobile.
+| [Plus Jakarta Sans](https://fonts.google.com/specimen/Plus+Jakarta+Sans) |🛑| 5 | 3 | 5 |x7|| Bulky line-height. Rouded shape.
+| [Raleway](https://fonts.google.com/specimen/Raleway) |🛑| ? | ? | ? |x9|✅| Elegant, medium width.
+| [Roboto](https://fonts.google.com/specimen/Roboto) |🛑| 5 | 5 | 4 |x9|✅| _**⚠Burned!**_ Used everywhere since MATERIAL librairy exist.
 | [Space Mono](https://fonts.google.com/specimen/Space+Mono) |🛑| 5 | 4 | 5 ||| Airy rounded shapes. Great for digits and `<code>`.
 | [Source Sans](https://fonts.adobe.com/fonts/source-sans) |🛑| ? | ? | ? ||✅| Adobes first open source typeface.
 | Trebuchet MS* |🛑| 4 | 5 | 3 ||| Common but always great.
