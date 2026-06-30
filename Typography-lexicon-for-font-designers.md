@@ -30,8 +30,8 @@
 | **D**| `letter-spacing` | Tracking<br/>Kerning | Le crénage
 || `margin-bottom` | Buttom gutter | Justification de paragraphe
 || `text-align: left/right`<br>`flex-direction: flex-start/flex-end`<br>`justify-content: flex-start/flex-end` | Left or Right justified. | Justifié à gauche ou à droite.
-||| Weight | Le poids
-||| Slant | L'inclinaison
+|| `font-weight` | Weight | Le poids
+|| `style` | Slant | L'inclinaison
 ||| Width | La chasse
 
 ### What is `em` !?
