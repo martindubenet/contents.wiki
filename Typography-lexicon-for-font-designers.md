@@ -24,12 +24,15 @@
 
 | Reference | CSS property | English printing terms | French printing terms
 | :---: | :--- | :--- | :---
-| **A**| `line-height` | Leading | Interligne
-| **B**| `font-size` | Font size | Corps du charactères
-| **C**| `vertical-align` | Baseline shift | Ligne de base
-| **D**| `letter-spacing` | Tracking<br/>Kerning | Crénage
+| **A**| `line-height` | Leading | L'interligne
+| **B**| `font-size` | Font size | Le corps du charactères
+| **C**| `vertical-align` | Baseline shift | La ligne de base
+| **D**| `letter-spacing` | Tracking<br/>Kerning | Le crénage
 || `margin-bottom` | Buttom gutter | Justification de paragraphe
 || `text-align: left/right`<br>`flex-direction: flex-start/flex-end`<br>`justify-content: flex-start/flex-end` | Left or Right justified. | Justifié à gauche ou à droite.
+||| Weight | Le poids
+||| Slant | L'inclinaison
+||| Width | La chasse
 
 ### What is `em` !?
 ![1em typography reference](https://i.ibb.co/W4hQs6mD/1em-typography-reference.png)<br/>
