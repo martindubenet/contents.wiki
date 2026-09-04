@@ -5,7 +5,7 @@
 
 ### Text writting
 
-* [Typora.io](https://typora.io/) : Is a **free** [Markdown.md](/martindubenet/contents/wiki/Markdown.md-references) file editor for all OS (Windows, Linux & BETA MacOS).
+* [Typora.io](https://typora.io/) : Is a [Markdown.md](/martindubenet/contents/wiki/Markdown.md-references) file editor for all OS (Windows, Linux & BETA MacOS).
 
 ### Translation
 
