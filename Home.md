@@ -24,16 +24,25 @@
 
 ## Image editing
 
+### Non AI options
+
 * [Draw.io](https://draw.io/) : Create diagrams exportable as SVG files.
 * [Figma](https://figma.com) : Vectorial drawing app. Same interactive mockup design tool as _ADOBE XD_ but free.
 * [Greenshot](http://getgreenshot.org/) : Screenshot capture and edit tool, perfect to anotation (_OS: Windows only_).
 * [Gimp](https://www.gimp.org/downloads/) : Open source photo editor _à la Photoshop_.
 * [InkScape](http://www.inkscape.org/) : Vectorial drawing app. Great vector graphic design for clean SVG files.
 
-### Images conversion (photos and videos)
+### Images file conversion (photos and videos)
 
 * [Irfan View](https://www.irfanview.com/) : Allow batch converting of Google's `.webp` picture files.
 
+## Free vectorial (`svg`) Illustrations and Icons sources
+
+* Google Fonts
+  * [Material Icons](https://fonts.google.com/icons?selected=Material+Icons)
+  * [Material Symbols](https://fonts.google.com/icons?icon.set=Material+Symbols)
+* [SVG Repo](https://www.svgrepo.com/)
+* [The Noun Project](https://thenounproject.com/)
 
 &nbsp;
 
