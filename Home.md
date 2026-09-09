@@ -1,4 +1,4 @@
-# ![wiki tab](https://martindube.net/assets/img/ext/github_wiki-martindubenet_heading--02.svg) Content Edition
+# # [![wiki tab](https://martindube.net/assets/img/ext/github_wiki-martindubenet_heading--02.svg)](/martindubenet/wed-dev-design/wiki) Content Edition
 > _Welcome to my shared personnal notes. Navigate the **sidebar menu** to find all my precious documents. Search for keywords._
 
 &nbsp;
